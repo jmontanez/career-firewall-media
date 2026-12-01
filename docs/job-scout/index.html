@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Job Scout: find jobs posted in the last 36 hours · The AI Career Firewall</title>
+<meta name="description" content="A free Claude skill that finds jobs posted in the last 36 hours that fit your resume, ranks them, tailors your resume for the ones you pick, and tracks it all in your own Notion.">
+<meta property="og:title" content="Job Scout: find jobs posted in the last 36 hours, and apply first">
+<meta property="og:description" content="Free Claude skill. Upload your resume once, say &quot;scout&quot; each morning.">
+<meta property="og:image" content="https://aicareerfirewall.com/assets/header.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600&display=swap">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="../"><img src="../assets/header.png" alt="The AI Career Firewall"></a>
+  <nav><a href="../">Home</a><a href="#setup">Setup</a><a href="#web">Web version</a><a href="#faq">FAQ</a></nav>
+</div></header>
+
+<main>
+<section><div class="wrap stack">
+  <span class="eyebrow">Free · Claude skill</span>
+  <h1>Find jobs posted in the last 36 hours, and apply first.</h1>
+  <p class="lead">Job Scout is a free skill for Claude. Give it your resume once. Every morning, say "scout" and it finds new jobs that fit you, ranks them, writes a resume for the ones you pick, and tracks everything in your own Notion.</p>
+  <div class="row">
+    <a class="btn" href="../downloads/career-firewall-job-scout.zip" data-copy="job-scout-download">Download Job Scout (ZIP)</a>
+    <span class="fine">Free. Setup takes about 15 minutes on a computer. Your resume stays in your own Claude and Notion.</span>
+  </div>
+</div></section>
+
+<section><div class="wrap stack">
+  <h2>What it does</h2>
+  <div class="grid">
+    <div class="card"><h3>Finds fresh jobs</h3><p>Checks LinkedIn, Indeed, other job boards and company career pages for jobs posted in the last 36 hours, and tells you how old each one is.</p></div>
+    <div class="card"><h3>Ranks them for you</h3><p>Scores each job out of 100 against your resume and shows the top 10, with why it fits and your biggest gap.</p></div>
+    <div class="card"><h3>Tailors your resume</h3><p>Rewrites your real experience to match the jobs you pick, plus a short cover note and screening answers. It never makes anything up.</p></div>
+    <div class="card"><h3>Tracks it in Notion</h3><p>A board in your own Notion moves each job from Found to Tailored, Applied, Interview and Offer, and reminds you to follow up.</p></div>
+  </div>
+</div></section>
+
+<section id="setup"><div class="wrap stack">
+  <h2>Set it up in 4 steps</h2>
+  <ol class="steps">
+    <li><b>Turn on file creation.</b> In Claude, open Settings, then Capabilities, and turn on "Code execution and file creation" (it may be called "Create and edit files").</li>
+    <li><b>Add the skill.</b> In Claude, click Customize, then Skills. Click +, then "Upload a skill", and choose the ZIP you downloaded. Don't unzip it.</li>
+    <li><b>Connect Notion.</b> Make a free account at notion.com if you don't have one. In Claude, click Customize, then Connectors, search for Notion, click Connect and allow access.</li>
+    <li><b>Say "set me up".</b> Start a new chat, attach your resume or your LinkedIn profile PDF, and type "set me up". Claude checks your setup, asks a few questions, and builds your Job Scout page in Notion.</li>
+  </ol>
+  <p class="fine">Getting your LinkedIn PDF: on a computer, open your LinkedIn profile, click Resources (or More) under your name, then Save to PDF.</p>
+</div></section>
+
+<section><div class="wrap stack">
+  <h2>Every day, say one of these</h2>
+  <div class="code"><div class="bar">What to type in Claude</div>
+<pre>scout                        find jobs from the last 36 hours
+tailor 1, 3                  resumes and answers for jobs 1 and 3
+applied to 1                 move job 1 to Applied, set a follow-up
+got an interview at Acme     move that job to Interview
+where am I?                  your counts and follow-ups
+update my profile            change titles, pay or locations</pre></div>
+</div></section>
+
+<section><div class="wrap stack">
+  <h2>What it won't do</h2>
+  <ul class="ticks">
+    <li><b>Make things up.</b> No invented numbers, titles or skills. If a bullet needs a number, it asks you.</li>
+    <li><b>Hit Submit for you.</b> It can fill in an application on a company's own career site, then it stops and shows you everything first.</li>
+    <li><b>Run bots on LinkedIn or Indeed.</b> LinkedIn bans bots, and auto-apply tools get accounts restricted. You get the link and the materials instead.</li>
+    <li><b>Share your data.</b> Your resume and job board stay in your own Claude and Notion. Nothing comes to this site.</li>
+  </ul>
+</div></section>
+
+<section id="web"><div class="wrap stack">
+  <span class="eyebrow">Coming next?</span>
+  <h2>Rather skip the setup? Get the web version first.</h2>
+  <p>I'm thinking about a version that runs right here on the site: upload your resume, get a morning email of fresh jobs that fit, and download a tailored resume in one click. Join the list if you'd use it.</p>
+  <form class="waitlist" data-source="job-scout-page" data-product="job-scout-web" data-ok="You're on the list. I'll email you when the web version is ready.">
+    <div class="row">
+      <input type="email" name="email" required placeholder="you@email.com" autocomplete="email" aria-label="Email">
+      <button class="btn" type="submit">I'd use the web version</button>
+    </div>
+    <p class="wl-msg" role="status" aria-live="polite"></p>
+    <p class="fine">I'll only email you about this, and you can unsubscribe anytime. <a href="../privacy/">Privacy</a></p>
+  </form>
+</div></section>
+
+<section id="faq"><div class="wrap stack">
+  <h2>Questions</h2>
+  <div class="faq">
+    <details><summary>Does it cost anything?</summary><p>The skill is free. You need a Claude account and a Notion account, and both have free plans.</p></details>
+    <details><summary>Will the free Claude plan work?</summary><p>Skills work on Claude's free plan, but it has daily message limits, and a full scout plus tailoring uses a lot of them. If Claude says connecting Notion needs a paid plan, skip that step: Job Scout will keep your profile in a Claude Project instead.</p></details>
+    <details><summary>Where does it find jobs?</summary><p>On a computer with Claude Code, it searches LinkedIn, Indeed, ZipRecruiter, Glassdoor and the career pages of companies you pick. In the regular Claude app it uses web search, which finds fewer, and it always gives you LinkedIn and Indeed links already filtered to fresh postings.</p></details>
+    <details><summary>Can it apply for me?</summary><p>It fills in applications on companies' own career sites if Claude has a browser, then waits for you to press Submit. It never applies on LinkedIn or Indeed for you.</p></details>
+    <details><summary>What can I look at before I upload it?</summary><p>The ZIP holds one plain-text file, SKILL.md. You can <a href="https://github.com/jmontanez/career-firewall-media/blob/main/skills/career-firewall-job-scout/SKILL.md">read it here</a> first.</p></details>
+    <details><summary>Something isn't working.</summary><p>Start a new chat and say "use Job Scout: set me up". Claude checks each setting and tells you what to fix. Still stuck? Email theaicareerfirewall@gmail.com with a screenshot.</p></details>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <span>The AI Career Firewall, a Montanez Solutions LLC brand · Contact: theaicareerfirewall@gmail.com</span>
+  <span><a href="../privacy/">Privacy</a> · <a href="../terms/">Terms</a> · <a href="../refunds/">Refunds</a></span>
+</div></footer>
+<script src="../waitlist.js"></script>
+<script src="../stats.js"></script>
+</body>
+</html>
