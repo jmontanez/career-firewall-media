@@ -2,6 +2,14 @@
 
 A skill saves instructions once so Claude follows them automatically, without you pasting a prompt every time.
 
+## Career Firewall Job Scout
+
+Finds jobs posted in the last 36 hours that fit your resume, ranks them, tailors your resume for the ones you pick, and tracks everything in your own Notion. You always press Submit yourself.
+
+**[Download the skill (ZIP) →](https://aicareerfirewall.com/downloads/career-firewall-job-scout.zip)** · [Setup steps →](https://aicareerfirewall.com/job-scout/)
+
+What's inside: one plain-text file, [SKILL.md](career-firewall-job-scout/SKILL.md).
+
 ## Career Firewall Resume Coach
 
 Makes every resume bullet lead with a measurable result, asks for real numbers instead of inventing them, and matches your resume to a job post.
