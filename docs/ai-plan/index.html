@@ -153,13 +153,14 @@ footer{margin-top:40px;font-size:12px;color:var(--muted)}
     <div class="locked" id="lockedPreview"></div>
     <form class="capture" onsubmit="emailScore(event)"><input type="email" id="leadEmail" required placeholder="you@company.com" aria-label="Email"><button class="btn sm">Email me my score</button></form>
     <p class="msg src" id="leadMsg" role="status"></p>
+    <p class="src">I'll email your score and occasional tips. Unsubscribe anytime. <a href="../privacy/">Privacy</a></p>
   </div>
   <div class="upsell" id="upsell">
     <h3>Get your full Vanguard Report</h3>
     <p>Opens right after checkout. A detailed report built from your answers: findings on every question, a week-by-week 12-week roadmap, a KPI tracker, tools matched to your gaps, a ready-to-sign Responsible AI Policy and a team survey.</p>
     <div class="price">
-      <div class="tierbox"><b>$49</b><span class="src" style="color:#9aa0ab">one-time</span><ul><li>Full personalized report</li><li>Responsible AI Policy, pre-filled</li><li>Tools matched to your gaps</li><li>12-week roadmap + KPI tracker</li></ul><a class="btn sm" href="https://buy.stripe.com/00w5kF0Kj6bOgHKe8p08g04" onclick="return goCheckout(event)">Get my report</a></div>
-      <div class="tierbox"><b>$299</b><span class="src" style="color:#9aa0ab">per quarter</span><ul><li>Everything in the report</li><li>60-minute strategy call</li><li>Team pulse survey + quarterly re-score</li><li>Progress tracked against your baseline</li></ul><a class="btn sm" href="https://buy.stripe.com/fZubJ31On2ZCfDG0hz08g05" onclick="return goCheckout(event)">Start advisory</a></div>
+      <div class="tierbox"><b>$49</b><span class="src" style="color:#9aa0ab">one-time</span><ul><li>Full personalized report</li><li>Responsible AI Policy, pre-filled</li><li>Tools matched to your gaps</li><li>12-week roadmap + KPI tracker</li></ul><a class="btn sm" href="https://buy.stripe.com/00w5kF0Kj6bOgHKe8p08g04" onclick="return goCheckout(event)">Get my report</a><span class="src" style="display:block;margin-top:6px"><a href="../refunds/">14-day money back</a></span></div>
+      <div class="tierbox"><b>$299</b><span class="src" style="color:#9aa0ab">per quarter</span><ul><li>Everything in the report</li><li>60-minute strategy call</li><li>Team pulse survey + quarterly re-score</li><li>Progress tracked against your baseline</li></ul><a class="btn sm" href="https://buy.stripe.com/fZubJ31On2ZCfDG0hz08g05" onclick="return goCheckout(event)">Start advisory</a><span class="src" style="display:block;margin-top:6px">Renews every 3 months until you cancel. Cancel anytime by email. <a href="../terms/">Terms</a> · <a href="../refunds/">Refunds</a></span></div>
     </div>
     <div id="checkoutMsg" class="notice hidden"></div>
   </div>
@@ -182,7 +183,7 @@ footer{margin-top:40px;font-size:12px;color:var(--muted)}
   <article class="doc" id="doc"></article>
 </section>
 
-<footer>Vanguard Check by <a href="../">The AI Career Firewall</a> · Contact: theaicareerfirewall@gmail.com<br>Benchmarks from PwC's 2026 Global CEO Survey. Scoring is directional, not a formal audit. Tool names are examples; check current plans and pricing.</footer>
+<footer>Vanguard Check by <a href="../">The AI Career Firewall</a> · Contact: theaicareerfirewall@gmail.com<br>Benchmarks from PwC's 2026 Global CEO Survey. Scoring is directional, not a formal audit. Tool names are examples; check current plans and pricing.<br><a href="../privacy/">Privacy</a> · <a href="../terms/">Terms</a> · <a href="../refunds/">Refunds</a></footer>
 </div>
 
 <script>
