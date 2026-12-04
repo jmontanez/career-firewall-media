@@ -1,4 +1,4 @@
-# Free Claude skills from The AI Career Firewall
+# Claude skills from The AI Career Firewall
 
 A skill saves instructions once so Claude follows them automatically, without you pasting a prompt every time.
 
@@ -6,9 +6,7 @@ A skill saves instructions once so Claude follows them automatically, without yo
 
 Finds jobs posted in the last 36 hours that fit your resume, ranks them, tailors your resume for the ones you pick, and tracks everything in your own Notion. You always press Submit yourself.
 
-**[Download the skill (ZIP) →](https://aicareerfirewall.com/downloads/career-firewall-job-scout.zip)** · [Setup steps →](https://aicareerfirewall.com/job-scout/)
-
-What's inside: one plain-text file, [SKILL.md](career-firewall-job-scout/SKILL.md).
+$19, one time. Testers get it free with a tester code at checkout. **[Get Job Scout →](https://aicareerfirewall.com/job-scout/)**
 
 ## Career Firewall Resume Coach
 
