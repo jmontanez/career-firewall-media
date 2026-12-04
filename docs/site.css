@@ -68,3 +68,32 @@ form.waitlist label.check input{width:18px;height:18px;accent-color:var(--accent
 form.audit{display:flex;flex-direction:column;gap:12px}
 form.audit input,form.audit textarea{font:inherit;font-size:17px;padding:13px 14px;border-radius:8px;border:1px solid var(--line);background:#05080d;color:var(--fg);width:100%}
 form.audit .btn{align-self:flex-start}
+/* Job Scout "How it works" diagram: YOU steps in orange, JOB SCOUT steps muted. */
+.flow{display:flex;flex-direction:column;gap:14px}
+.flow-phase{font-family:var(--mono);font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:12px}
+.flow-phase::after{content:"";flex:1;height:1px;background:var(--line)}
+.flow-steps{list-style:none;margin:0 0 10px;padding:0 0 0 26px;position:relative;display:flex;flex-direction:column;gap:12px}
+.flow-steps::before{content:"";position:absolute;left:8px;top:10px;bottom:10px;width:2px;background:var(--line)}
+.flow-steps li{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px;display:flex;flex-direction:column;gap:4px}
+.flow-steps li::before{content:"";position:absolute;left:-26px;top:20px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:2px solid var(--muted)}
+.flow-steps li b{font-family:var(--display);font-size:18px;font-weight:800;line-height:1.2}
+.flow-steps li > span:last-child{color:var(--muted);font-size:15px;line-height:1.5}
+.flow-steps .who{align-self:flex-start;font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:2px 8px;border-radius:4px;border:1px solid var(--line);color:var(--muted)}
+.flow-steps li.you{border:2px solid var(--accent);background:var(--panel-2)}
+.flow-steps li.you::before{background:var(--accent);border-color:var(--accent)}
+.flow-steps li.you .who{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+@media (min-width:720px){
+  .flow-steps{padding:0}
+  .flow-steps::before{left:50%;margin-left:-1px}
+  .flow-steps li{width:calc(50% - 26px)}
+  .flow-steps li.you{align-self:flex-start}
+  .flow-steps li.bot{align-self:flex-end}
+  .flow-steps li::before{top:20px}
+  .flow-steps li.you::before{left:auto;right:-35px}
+  .flow-steps li.bot::before{left:-35px}
+}
+.yourpart{background:var(--panel-2);border:2px solid var(--accent);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:12px}
+.yourpart ol{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:6px;font-family:var(--display);font-weight:700;font-size:18px}
+.yourpart ol li::marker{color:var(--accent)}
+.yourpart em{font-style:normal;color:var(--muted);font-weight:600;font-size:15px}
+.yourpart .btn{align-self:flex-start;font-size:16px;padding:12px 20px;min-height:44px}
