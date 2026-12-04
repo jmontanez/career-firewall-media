@@ -7,7 +7,7 @@
 <link rel="canonical" href="https://aicareerfirewall.com/job-scout/">
 <meta name="description" content="A Claude skill that finds jobs posted in the last 36 hours that fit your resume, ranks them, tailors your resume for the ones you pick, and tracks it all in your own Notion.">
 <meta property="og:title" content="Job Scout: find jobs posted in the last 36 hours, and apply first">
-<meta property="og:description" content="Claude skill, free for testers. Upload your resume once, say &quot;scout&quot; each morning.">
+<meta property="og:description" content="Claude skill. Upload your resume once. Fresh jobs land in your Notion every morning.">
 <meta property="og:image" content="https://aicareerfirewall.com/assets/header.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600&display=swap">
@@ -23,7 +23,7 @@
 <section><div class="wrap stack">
   <span class="eyebrow">Claude skill · Free for testers</span>
   <h1>Find jobs posted in the last 36 hours, and apply first.</h1>
-  <p class="lead">Job Scout is a skill for Claude. Give it your resume once. Every morning, say "scout" and it finds new jobs that fit you, ranks them, writes a resume for the ones you pick, and tracks everything in your own Notion.</p>
+  <p class="lead">Job Scout is a skill for Claude. Give it your resume once. Every morning it finds new jobs that fit you and puts them on a board in your own Notion. Drag the ones you like, and it writes a tailored resume and finds the right person to message.</p>
   <div class="row">
     <a class="btn" href="https://buy.stripe.com/bJe14p3Wv57K3UY3tL08g06">Get Job Scout for $19</a>
     <span class="fine">Testers: enter your tester code at checkout and pay $0. Setup takes about 15 minutes on a computer. Your resume stays in your own Claude and Notion.</span>
@@ -32,38 +32,46 @@
 
 <section id="how"><div class="wrap stack">
   <span class="eyebrow">How it works</span>
-  <h2>You do four small things. Job Scout does the rest.</h2>
-  <p class="lead">Orange steps are yours. Everything else happens on its own.</p>
+  <h2>Set it up once. Then it runs every morning on its own.</h2>
+  <p class="lead">Everything lands on a job board in your own Notion. Orange steps are yours. The rest happens without you.</p>
 
   <div class="flow">
-    <h3 class="flow-phase">Once</h3>
+    <h3 class="flow-phase">Once, about 15 minutes</h3>
     <ol class="flow-steps">
-      <li class="you"><span class="who">You</span><b>Upload your resume</b><span>Attach your resume or LinkedIn PDF and say "set me up". About 15 minutes, one time.</span></li>
-      <li class="bot"><span class="who">Job Scout</span><b>Learns what you want</b><span>Reads your resume, suggests the job titles to search, and builds your job board in Notion.</span></li>
+      <li class="you"><span class="who">You</span><b>Upload your resume</b><span>Attach your resume or LinkedIn PDF in Claude and say "set me up".</span></li>
+      <li class="bot"><span class="who">Job Scout</span><b>Builds your Notion board</b><span>Reads your resume, picks the job titles to search, and makes a Job Scout board in your Notion: Found, Picked, Tailored, Applied, Interview, Offer.</span></li>
+      <li class="you"><span class="who">You</span><b>Turn on the daily run</b><span>Job Scout walks you through it: a scheduled task in Claude that runs every weekday morning.</span></li>
     </ol>
 
-    <h3 class="flow-phase">Every morning</h3>
+    <h3 class="flow-phase">Every morning, automatically</h3>
     <ol class="flow-steps">
-      <li class="you"><span class="who">You</span><b>Say "scout"</b><span>One word. Or set it to run on its own every weekday.</span></li>
-      <li class="bot"><span class="who">Job Scout</span><b>Finds fresh jobs</b><span>Checks job boards and company career pages for jobs posted in the last 36 hours.</span></li>
-      <li class="bot"><span class="who">Job Scout</span><b>Ranks the top 10</b><span>Scores each job out of 100 against your resume, with why it fits and your biggest gap. Adds them to your board.</span></li>
-      <li class="you"><span class="who">You</span><b>Pick the ones you like</b><span>Type their numbers, like "tailor 1, 3".</span></li>
-      <li class="bot"><span class="who">Job Scout</span><b>Tailors your resume</b><span>A resume built for each job from your real experience, plus a cover note and screening answers.</span></li>
-      <li class="bot"><span class="who">Job Scout</span><b>Finds someone to message</b><span>The likely hiring manager or someone on the team, with a short note written for you.</span></li>
-      <li class="you"><span class="who">You</span><b>Press Submit and send the note</b><span>You stay in control. Nothing is sent or submitted without you.</span></li>
-      <li class="bot"><span class="who">Job Scout</span><b>Tracks it and reminds you</b><span>Moves each job across your board and tells you when to follow up.</span></li>
+      <li class="bot"><span class="who">Job Scout</span><b>Finds and ranks fresh jobs</b><span>Checks job boards and company career pages for jobs posted in the last 36 hours, scores them against your resume, and adds the best to <em>Found</em>.</span></li>
+      <li class="you"><span class="who">You</span><b>Drag the ones you like to Picked</b><span>Right in Notion, on your phone or computer. No typing in Claude.</span></li>
+      <li class="bot"><span class="who">Job Scout</span><b>Tailors and finds someone to message</b><span>On the next run, each picked job gets a tailored resume, a cover note, screening answers, the person to message and a note to send. All on the job's Notion page, moved to <em>Tailored</em>.</span></li>
+      <li class="you"><span class="who">You</span><b>Apply, send the note, drag to Applied</b><span>You press Submit and send the note yourself. Nothing goes out without you.</span></li>
+      <li class="bot"><span class="who">Job Scout</span><b>Reminds you to follow up</b><span>Dates each application and puts a short follow-up note on the card when it's time.</span></li>
     </ol>
   </div>
 
+  <figure class="board" aria-label="Your Job Scout board in Notion">
+    <figcaption>Your Job Scout board in Notion</figcaption>
+    <div class="cols">
+      <div class="col"><h4>Found</h4><div class="jc">Ops Manager · <span>92</span></div><div class="jc">Program Lead · <span>88</span></div><div class="jc">Ops Director · <span>81</span></div></div>
+      <div class="col you"><h4>Picked</h4><div class="jc moved">Ops Manager · <span>92</span></div><p class="drag">You drag</p></div>
+      <div class="col"><h4>Tailored</h4><div class="jc">Program Lead<small>Resume ✓ · Note to Dana ✓</small></div></div>
+      <div class="col you"><h4>Applied</h4><div class="jc">Ops Lead<small>Follow up Thu</small></div><p class="drag">You drag</p></div>
+    </div>
+  </figure>
+
   <div class="yourpart">
-    <h3>Your part, start to finish</h3>
+    <h3>Your part</h3>
     <ol>
-      <li>Upload your resume <em>(once)</em></li>
-      <li>Say "scout"</li>
-      <li>Pick the jobs you like</li>
-      <li>Press Submit and send the note</li>
+      <li>Upload your resume and turn on the daily run <em>(once)</em></li>
+      <li>In Notion, drag the jobs you like to Picked</li>
+      <li>Apply, send the note, and drag the card to Applied</li>
     </ol>
-    <a class="btn ghost" href="#setup">See the 4 setup steps</a>
+    <p class="fine">Want a picked job done right now instead of the next morning? Say "daily run" in Claude.</p>
+    <a class="btn ghost" href="#setup">See the setup steps</a>
   </div>
 </div></section>
 
@@ -74,7 +82,7 @@
     <div class="card"><h3>Ranks them for you</h3><p>Scores each job out of 100 against your resume and shows the top 10, with why it fits and your biggest gap.</p></div>
     <div class="card"><h3>Tailors your resume</h3><p>Rewrites your real experience to match the jobs you pick, plus a short cover note and screening answers. It never makes anything up.</p></div>
     <div class="card"><h3>Finds someone to message</h3><p>Finds the likely hiring manager or someone on the team from public sources, guesses their work email, and writes a short note for you to send.</p></div>
-    <div class="card"><h3>Tracks it in Notion</h3><p>A board in your own Notion moves each job from Found to Tailored, Applied, Interview and Offer, and reminds you to follow up.</p></div>
+    <div class="card"><h3>Runs from your Notion</h3><p>A board in your own Notion is where you work. Drag a job to Picked and the next run tailors it. Drag it to Applied and it reminds you to follow up.</p></div>
   </div>
 </div></section>
 
@@ -84,15 +92,17 @@
     <li><b>Turn on file creation.</b> In Claude, open Settings, then Capabilities, and turn on "Code execution and file creation" (it may be called "Create and edit files").</li>
     <li><b>Add the skill.</b> In Claude, click Customize, then Skills. Click +, then "Upload a skill", and choose the ZIP from your download page. Don't unzip it.</li>
     <li><b>Connect Notion.</b> Make a free account at notion.com if you don't have one. In Claude, click Customize, then Connectors, search for Notion, click Connect and allow access.</li>
-    <li><b>Say "set me up".</b> Start a new chat, attach your resume or your LinkedIn profile PDF, and type "set me up". Claude checks your setup, asks a few questions, and builds your Job Scout page in Notion.</li>
+    <li><b>Say "set me up".</b> Start a new chat, attach your resume or your LinkedIn profile PDF, and type "set me up". Claude checks your setup, asks a few questions, builds your Job Scout board in Notion, and walks you through turning on the daily run.</li>
   </ol>
   <p class="fine">Getting your LinkedIn PDF: on a computer, open your LinkedIn profile, click Resources (or More) under your name, then Save to PDF.</p>
 </div></section>
 
 <section><div class="wrap stack">
-  <h2>Every day, say one of these</h2>
+  <h2>Prefer typing? Say one of these</h2>
+  <p>You don't have to. The daily run and your Notion board cover everything. These are there if you want them.</p>
   <div class="code"><div class="bar">What to type in Claude</div>
-<pre>scout                        find jobs from the last 36 hours
+<pre>daily run                    do this morning's run now
+scout                        find jobs from the last 36 hours
 tailor 1, 3                  resumes and answers for jobs 1 and 3
 contacts 1, 3                who to message at those companies, and what to say
 applied to 1                 move job 1 to Applied, set a follow-up

@@ -97,3 +97,20 @@ form.audit .btn{align-self:flex-start}
 .yourpart ol li::marker{color:var(--accent)}
 .yourpart em{font-style:normal;color:var(--muted);font-weight:600;font-size:15px}
 .yourpart .btn{align-self:flex-start;font-size:16px;padding:12px 20px;min-height:44px}
+.flow-steps li em{font-style:normal;color:var(--fg);font-weight:600}
+/* mini Notion board */
+.board{margin:0;background:#05080d;border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:12px}
+.board figcaption{font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.board .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+@media (min-width:560px){.board .cols{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.board .col{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.board .col.you{border-color:var(--accent)}
+.board h4{margin:0;font-family:var(--display);font-size:13px;font-weight:800;color:var(--muted)}
+.board .col.you h4{color:var(--accent)}
+.board .jc{background:var(--panel-2);border:1px solid var(--line);border-radius:6px;padding:6px 7px;font-size:12px;line-height:1.3;font-weight:600;overflow-wrap:break-word}
+.board .jc span{color:var(--accent)}
+.board .jc small{display:block;color:var(--good);font-weight:600;font-size:11px;margin-top:2px}
+.board .jc.moved{border:1px dashed var(--accent)}
+.board .drag{margin:0;font-family:var(--mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+@media (min-width:720px){.board{padding:20px}.board .jc{font-size:14px;padding:8px 10px}.board h4{font-size:15px}.board .jc small{font-size:12px}.board .drag{font-size:11px}}
+.yourpart .fine{margin-top:-2px}
