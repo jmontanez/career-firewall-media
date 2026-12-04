@@ -1,0 +1,58 @@
+{
+  "_how_to_use": "Copy to stories/fNN/spec.json on the media branch. Fill in every field. Keep each script beat under its word limit. Nothing is rendered until Jason sets status to approved. See planning/story-series.md.",
+  "_word_limits": { "hook": 12, "tension": 18, "turn": 22, "payoff": 15, "cta": 10 },
+
+  "series": "Firewall Files",
+  "file_no": 1,
+  "slug": "zero-callbacks",
+  "pillar": "entertain",
+  "status": "draft",
+
+  "true_story": {
+    "is_true": false,
+    "ok_to_share": false,
+    "notes": "Jason confirms this happened and he's fine sharing it. Layoff stories need his explicit OK."
+  },
+
+  "script": {
+    "hook": {
+      "on_screen": "100 applications. Zero callbacks.",
+      "spoken": "100 applications. Zero callbacks. The problem was my resume's top third."
+    },
+    "tension": "I kept fixing my cover letters. I didn't know recruiters only skim the top.",
+    "turn": "If the top third doesn't say what job you want and your best result, nobody reads the rest.",
+    "payoff": "Read only your top third today. Can a stranger tell what you want?",
+    "cta": "Prompt #34 checks it for you. It's in my bio."
+  },
+
+  "cta": {
+    "type": "bio",
+    "text": "Prompt #34 checks it for you. It's in my bio.",
+    "keyword": null
+  },
+
+  "links_to": {
+    "kind": "prompt",
+    "ref": "#34",
+    "url": "https://github.com/jmontanez/career-firewall-media#34-100-applications-no-callbacks-check-the-top-third-first"
+  },
+
+  "production": {
+    "voice": "vidIQ: My authorized voice",
+    "target_seconds": 30,
+    "title_tag": "FIREWALL FILES · #01",
+    "video": "stories/f01/f01-zero-callbacks.mp4",
+    "cover": "stories/f01/f01-cover.jpg"
+  },
+
+  "posted": { "date": null, "url": null },
+
+  "results": {
+    "shares": null,
+    "avg_watch_seconds": null,
+    "saves": null,
+    "follows": null,
+    "comments": null,
+    "signups": null
+  }
+}
