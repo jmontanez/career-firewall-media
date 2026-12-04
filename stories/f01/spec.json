@@ -1,0 +1,55 @@
+{
+  "series": "Firewall Files",
+  "file_no": 1,
+  "slug": "150-applications",
+  "pillar": "entertain",
+  "status": "approved",
+
+  "true_story": {
+    "is_true": true,
+    "ok_to_share": true,
+    "notes": "Jason's own job search: 150+ applications, rejection emails every day, the same resume each time. He paid a service for search, tailoring and outreach. Callbacks came, but networking worked best. It cost a lot, which is why Career Firewall exists. Don't name the service or the amount."
+  },
+
+  "script": {
+    "hook": {
+      "on_screen": "150 applications. Zero callbacks.",
+      "spoken": "150 applications. Zero callbacks. Same resume every single time."
+    },
+    "tension": "I checked my email every day. Just rejections. I never changed a thing.",
+    "turn": "I finally paid for help. Tailored resumes got callbacks. But reaching real people at the company worked best.",
+    "payoff": "Tailor the top of your resume to each job. Then message one person there.",
+    "cta": "Want to test my Job Scout free? Link in bio."
+  },
+
+  "cta": {
+    "type": "bio",
+    "text": "Want to test my Job Scout free? Link in bio.",
+    "keyword": null
+  },
+
+  "links_to": {
+    "kind": "skill",
+    "ref": "Job Scout",
+    "url": "https://aicareerfirewall.com/job-scout/"
+  },
+
+  "production": {
+    "voice": "vidIQ: My authorized voice",
+    "target_seconds": 30,
+    "title_tag": "FIREWALL FILES · #01",
+    "video": "stories/f01/f01-150-applications.mp4",
+    "cover": "stories/f01/f01-cover.jpg"
+  },
+
+  "posted": { "date": null, "url": null },
+
+  "results": {
+    "shares": null,
+    "avg_watch_seconds": null,
+    "saves": null,
+    "follows": null,
+    "comments": null,
+    "signups": null
+  }
+}
