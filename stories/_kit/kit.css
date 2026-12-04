@@ -1,0 +1,52 @@
+/* Firewall Files reel kit: shared look for every episode (1080x1920). */
+@font-face{font-family:"Archivo";src:url(fonts/archivo.woff2) format("woff2");font-weight:100 900}
+@font-face{font-family:"IBM Plex Sans";src:url(fonts/plexsans.woff2) format("woff2");font-weight:100 700}
+@font-face{font-family:"IBM Plex Mono";src:url(fonts/plexmono.woff2) format("woff2");font-weight:600}
+
+:root{
+  --bg:#090d14;--panel:#111824;--line:#253047;--fg:#f3f5f8;--muted:#a3adbf;
+  --accent:#f58c2d;--accent-ink:#090d14;--good:#5fd39b;--bad:#ff6b6b;
+  --display:"Archivo",sans-serif;--body:"IBM Plex Sans",sans-serif;--mono:"IBM Plex Mono",monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg)}
+body{font-family:var(--body);color:var(--fg)}
+#stage{position:absolute;inset:0;overflow:hidden}
+
+/* background: dark grid with a slow orange glow */
+#bg{position:absolute;inset:-200px;
+  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+  background-size:90px 90px;opacity:.28}
+#glow{position:absolute;width:1400px;height:1400px;border-radius:50%;
+  background:radial-gradient(circle,rgba(245,140,45,.20),rgba(245,140,45,0) 62%);left:-160px;top:-250px}
+#vignette{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,rgba(9,13,20,0) 40%,rgba(9,13,20,.85) 100%)}
+
+/* series tag + progress bar (top safe area) */
+#tag{position:absolute;left:72px;top:150px;font-family:var(--mono);font-weight:600;font-size:34px;letter-spacing:.14em;color:var(--accent);
+  display:flex;align-items:center;gap:18px}
+#tag .dot{width:18px;height:18px;border-radius:50%;background:var(--accent);box-shadow:0 0 18px var(--accent)}
+#progress{position:absolute;left:72px;right:72px;top:118px;height:6px;border-radius:3px;background:rgba(243,245,248,.12)}
+#progress i{display:block;height:100%;border-radius:3px;background:var(--accent);width:0}
+
+/* episode scenes live in #scene (y ~ 300 to 1250) */
+#scene{position:absolute;left:0;right:0;top:0;bottom:0}
+.layer{position:absolute;left:0;right:0;will-change:transform,opacity}
+
+/* burned-in captions (kept above Instagram's bottom UI) */
+#cap{position:absolute;left:80px;right:140px;top:1330px;text-align:center;display:flex;justify-content:center}
+#cap span{display:inline-block;font-family:var(--display);font-weight:800;font-size:70px;line-height:1.12;
+  padding:14px 30px 18px;border-radius:18px;background:rgba(9,13,20,.82);color:var(--fg);
+  box-shadow:0 0 0 2px rgba(243,245,248,.08)}
+#cap span b{color:var(--accent);font-weight:800}
+
+/* end card (same every episode) */
+#end{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;
+  padding:0 110px 160px;background:var(--bg)}
+#end .mark{font-family:var(--mono);font-weight:600;font-size:36px;letter-spacing:.22em;color:var(--accent);margin-bottom:64px;
+  display:flex;align-items:center;gap:20px}
+#end .mark .dot{width:20px;height:20px;border-radius:50%;background:var(--accent);box-shadow:0 0 20px var(--accent)}
+#end h2{font-family:var(--display);font-weight:800;font-size:104px;line-height:1.04;letter-spacing:-.01em}
+#end .btn{margin-top:70px;font-family:var(--display);font-weight:800;font-size:64px;color:var(--accent-ink);
+  background:var(--accent);padding:26px 64px;border-radius:999px;box-shadow:0 18px 60px rgba(245,140,45,.35)}
+#end .follow{margin-top:90px;font-size:44px;color:var(--muted);font-weight:600}
+#end .follow b{color:var(--fg)}

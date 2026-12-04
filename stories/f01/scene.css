@@ -1,0 +1,71 @@
+/* Firewall Files #01: 150 applications */
+.f-hook{top:300px;text-align:center}
+.f-hook .l1{font-family:var(--display);font-weight:800;font-size:132px;line-height:1;letter-spacing:-.02em}
+.f-hook .l1 .num{color:var(--fg);display:inline-block;min-width:3.2ch;text-align:right}
+.f-hook .l2{font-family:var(--display);font-weight:800;font-size:132px;line-height:1;letter-spacing:-.02em;margin-top:28px}
+.f-hook .l2 .z{color:var(--accent)}
+
+.stack{top:900px;height:470px}
+.doc{position:absolute;left:50%;top:0;width:330px;height:430px;margin-left:-165px;border-radius:18px;background:#f3f5f8;
+  box-shadow:0 30px 60px rgba(0,0,0,.45);padding:34px 30px;color:#1b2333}
+.doc .nm{height:22px;width:62%;background:#1b2333;border-radius:6px}
+.doc .sub{height:12px;width:44%;background:#8b95a7;border-radius:6px;margin-top:14px}
+.doc .ln{height:10px;background:#c9d0db;border-radius:5px;margin-top:16px}
+.doc .ln.s{width:70%}
+.doc .hr{height:2px;background:#dfe4ec;margin:26px 0 6px}
+.doc .file{position:absolute;left:0;right:0;bottom:-58px;text-align:center;font-family:var(--mono);font-size:26px;color:var(--muted)}
+
+/* inbox */
+.inbox{top:290px;left:72px;right:72px;height:990px;background:var(--panel);border:2px solid var(--line);border-radius:30px;overflow:hidden}
+.inbox .hd{display:flex;align-items:center;justify-content:space-between;padding:34px 40px;border-bottom:2px solid var(--line)}
+.inbox .hd h3{font-family:var(--display);font-weight:800;font-size:56px}
+.inbox .badge{font-family:var(--mono);font-weight:600;font-size:34px;background:var(--bad);color:#fff;border-radius:999px;padding:8px 24px}
+.inbox .rows{position:absolute;left:0;right:0;top:132px}
+.row{position:absolute;left:0;right:0;height:132px;padding:22px 40px;border-bottom:2px solid var(--line);background:var(--panel)}
+.row .top{display:flex;justify-content:space-between;font-size:31px;font-weight:600}
+.row .top .d{font-family:var(--mono);color:var(--muted);font-size:27px}
+.row .sn{font-size:28px;color:var(--muted);margin-top:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row .sn b{color:var(--bad);font-weight:600}
+.same{top:560px;text-align:center}
+.same .card{display:inline-block;background:var(--bg);border:3px solid var(--accent);border-radius:28px;padding:40px 60px;box-shadow:0 30px 90px rgba(0,0,0,.6)}
+.same .card .k{font-family:var(--mono);font-weight:600;font-size:34px;color:var(--muted);letter-spacing:.06em}
+.same .card .v{font-family:var(--display);font-weight:800;font-size:96px;color:var(--accent);margin-top:8px}
+
+/* turn: resume, tailoring, call, message */
+.resume{top:300px;height:980px}
+.resume .doc{width:620px;height:820px;margin-left:-310px;padding:56px 54px}
+.resume .doc .nm{height:40px}
+.resume .doc .sub{height:20px;margin-top:20px}
+.resume .doc .ln{height:16px;margin-top:24px}
+.resume .topthird{position:absolute;left:24px;right:24px;top:24px;height:250px;border-radius:16px;border:6px solid var(--accent);
+  background:rgba(245,140,45,.10)}
+.resume .tl{position:absolute;left:50%;top:-34px;transform:translateX(-50%);white-space:nowrap;background:var(--accent);color:var(--accent-ink);
+  font-family:var(--mono);font-weight:600;font-size:28px;letter-spacing:.08em;padding:10px 22px;border-radius:999px}
+.call{top:1010px;left:200px;right:200px}
+.call .box{display:flex;align-items:center;gap:28px;background:#1a2433;border:2px solid var(--line);border-radius:28px;padding:26px 34px;box-shadow:0 30px 70px rgba(0,0,0,.55)}
+.call .ic{width:84px;height:84px;border-radius:50%;background:var(--good);display:flex;align-items:center;justify-content:center;flex:none}
+.call .t1{font-weight:600;font-size:36px}
+.call .t2{font-size:28px;color:var(--muted);margin-top:4px}
+
+.chat{top:330px;left:80px;right:80px}
+.chat .who{display:flex;align-items:center;gap:26px;padding-bottom:30px;border-bottom:2px solid var(--line)}
+.chat .av{width:110px;height:110px;border-radius:50%;background:linear-gradient(135deg,#3b4a66,#253047);display:flex;align-items:center;justify-content:center;flex:none}
+.chat .nm{font-family:var(--display);font-weight:800;font-size:48px}
+.chat .rl{font-size:30px;color:var(--muted);margin-top:4px}
+.bub{max-width:760px;font-size:38px;line-height:1.35;padding:28px 36px;border-radius:34px;margin-top:40px}
+.bub.me{margin-left:auto;background:var(--accent);color:var(--accent-ink);border-bottom-right-radius:10px;font-weight:600}
+.bub.them{background:#1f2a3c;border-bottom-left-radius:10px}
+.bub.me + .st{text-align:right;font-family:var(--mono);font-size:26px;color:var(--muted);margin-top:12px}
+.best{text-align:center;margin-top:70px}
+.best span{display:inline-block;font-family:var(--mono);font-weight:600;font-size:40px;letter-spacing:.12em;color:var(--accent);
+  border:3px solid var(--accent);border-radius:999px;padding:16px 40px}
+
+/* payoff */
+.pay{top:320px;left:72px;right:72px}
+.pay .k{font-family:var(--mono);font-weight:600;font-size:36px;letter-spacing:.16em;color:var(--accent);margin-bottom:46px;text-align:center}
+.step{display:flex;gap:36px;align-items:flex-start;background:var(--panel);border:2px solid var(--line);border-radius:30px;padding:44px 44px;margin-bottom:40px}
+.step .n{width:108px;height:108px;border-radius:50%;flex:none;display:flex;align-items:center;justify-content:center;
+  font-family:var(--display);font-weight:800;font-size:60px;background:var(--line);color:var(--fg)}
+.step.done .n{background:var(--accent);color:var(--accent-ink)}
+.step .tx{font-family:var(--display);font-weight:800;font-size:62px;line-height:1.08}
+.step .tx em{font-style:normal;color:var(--accent)}
