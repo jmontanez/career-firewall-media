@@ -18,6 +18,9 @@ const PRODUCTS: Record<string, Product> = {
   plink_1UR9xXRvU39RPolQVt1xGFUH: { name: "Layoff Survival Prompt Kit", page: "thanks", keep: ONE_TIME, steps: "Open the PDF and start with the prompts for the day you get the notice." },
   plink_1Uj4XCRvU39RPolQ6rDSHxvH: { name: "Job Scout", page: "thanks", keep: JOB_SCOUT_KEEP, portal: true, steps: JOB_SCOUT_STEPS },
   plink_1Uj7qsRvU39RPolQPjT9YoLK: { name: "Job Scout", page: "thanks", keep: JOB_SCOUT_KEEP, portal: true, steps: JOB_SCOUT_STEPS },
+  // Private tester link: 90-day free trial, no card, cancels itself at the end. No subscription page to manage.
+  plink_1UjBb7RvU39RPolQ7LZvEjd0: { name: "Job Scout", page: "thanks", steps: JOB_SCOUT_STEPS,
+    keep: "Your free tester access lasts 3 months and ends on its own. No card is on file, so you'll never be charged. Until then this link always has the newest version." },
   plink_1UZJHLRvU39RPolQJkf26VTX: { name: "Vanguard Report", page: "ai-plan", keep: REPORT_KEEP, steps: "Your report opens on the page. Save it as a PDF from there so you have a copy." },
   plink_1UZJHNRvU39RPolQ3WFujQsD: { name: "Vanguard Advisory", page: "ai-plan", portal: true, subject: "Welcome to Vanguard Advisory: your report is ready",
     steps: "Your plan includes a 60-minute strategy call, a team pulse survey and a quarterly re-score. Reply to this email to book your call.",
