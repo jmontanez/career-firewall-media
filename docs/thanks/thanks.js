@@ -7,10 +7,12 @@
   // Only http(s) links from our own site, Stripe or our Supabase project are ever shown.
   var OK=/^https:\/\/(aicareerfirewall\.com|billing\.stripe\.com|hixdlykszbcerlccvhkq\.supabase\.co)\//;
   function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e;}
-  function link(l,cls){if(!l||typeof l.url!=='string'||!OK.test(l.url))return null;var a=el('a',cls,String(l.label||l.url));a.href=l.url;return a;}
+  function link(l,cls){if(!l||typeof l!=='object'||typeof l.url!=='string'||!OK.test(l.url))return null;var a=el('a',cls,str(l.label)||l.url);a.href=l.url;return a;}
+  function str(x){return typeof x==='string'?x:'';}
   function show(r){
-    title.textContent=String(r.title||'Something went wrong');
-    msg.textContent=String(r.message||'');
+    if(!r||typeof r!=='object'||typeof r.title!=='string')r={ok:false,title:"We couldn't load your files",message:"Your payment is safe. Refresh this page in a minute, or email theaicareerfirewall@gmail.com with the email you paid with and we'll send your files."};
+    title.textContent=r.title;
+    msg.textContent=str(r.message);
     if(Array.isArray(r.files)&&r.files.length){
       var ul=el('ul','files');
       r.files.forEach(function(f){var a=link(f);if(a){a.setAttribute('download','');var li=el('li');li.appendChild(a);ul.appendChild(li);}});
@@ -20,8 +22,8 @@
     var n=link(r.next,'btn'); if(n){n.textContent='Next: '+n.textContent;row.appendChild(n);any=true;}
     (Array.isArray(r.links)?r.links:[]).forEach(function(l){var a=link(l,'btn ghost');if(a){row.appendChild(a);any=true;}});
     if(any)box.appendChild(row);
-    if(r.note){
-      var p=el('p','fine',String(r.note));
+    if(str(r.note)){
+      var p=el('p','fine',r.note);
       (Array.isArray(r.noteLinks)?r.noteLinks:[]).forEach(function(l){var a=link(l);if(a){p.appendChild(document.createTextNode(' '));p.appendChild(a);}});
       box.appendChild(p);
     }

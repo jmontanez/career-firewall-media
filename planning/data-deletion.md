@@ -17,7 +17,9 @@ union all select 'cf_deliveries', count(*) from cf_deliveries, e where lower(cf_
 union all select 'vanguard_purchases', count(*) from vanguard_purchases, e where lower(vanguard_purchases.email)=e.email;
 ```
 
-`vanguard_drafts` and `cf_site_events` hold no email. Drafts are anonymous and short-lived; usage events are tied only to a random browser ID, so there is nothing to look up.
+`cf_site_events` holds no email; usage events are tied only to a random browser ID, so there is nothing to look up.
+
+`vanguard_drafts` holds AI plan answers and company names but no email. To find theirs: in Stripe, open each of their checkout sessions and copy `client_reference_id`; that is the draft id. Free scorecard users who never paid can't be matched to a draft without that id.
 
 ## 3. Delete or strip it
 
@@ -29,6 +31,8 @@ delete from cf_audit_requests where lower(email)=lower('person@example.com');
 -- Orders: keep the bare order row (order number, product, dates) for tax records; remove the email and answers.
 update cf_deliveries set email=null where lower(email)=lower('person@example.com');
 update vanguard_purchases set email=null, inputs='{}'::jsonb where lower(email)=lower('person@example.com');
+-- AI plan drafts: one line per client_reference_id found in Stripe.
+delete from vanguard_drafts where id='<client_reference_id>';
 commit;
 ```
 
