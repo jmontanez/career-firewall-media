@@ -179,3 +179,23 @@ header.top nav a[aria-current="page"]{color:var(--accent);text-decoration:underl
 .foot-nav{font-family:var(--display);font-weight:600;color:var(--muted);margin-bottom:6px}
 .foot-nav a{color:var(--fg);text-decoration:none}
 .foot-nav a:hover{color:var(--accent)}
+/* Phone menu: 6 links in an even 3 x 2 grid; "Interview Firewall" shortens to "Interview" (full name stays for screen readers). */
+@media (max-width:600px){
+  header.top .wrap{padding-block:6px}
+  header.top img{height:40px}
+  header.top nav{display:grid;grid-template-columns:repeat(3,1fr);width:100%;margin-inline:0;gap:0}
+  header.top nav a{position:relative;justify-content:center;padding-inline:4px;font-size:15px}
+  header.top nav .long{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .toc span{flex-basis:100%;padding-bottom:0}
+}
+@media (max-width:350px){header.top nav a{font-size:14px}}
+.kit-buy{margin-top:4px}
+/* Download page file list */
+ul.files{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
+ul.files a{display:flex;align-items:center;min-height:48px;padding:10px 16px;border:1px solid var(--control);border-radius:10px;color:var(--fg);font-weight:600;text-decoration:none;overflow-wrap:anywhere}
+ul.files a::before{content:"↓";color:var(--accent);margin-right:10px;font-weight:700}
+ul.files a:hover{border-color:var(--accent);color:var(--accent)}
+/* Wider header so the logo and all six links share one row on tablets and desktops. */
+@media (min-width:601px){header.top .wrap{max-width:1100px;flex-wrap:nowrap}}
+@media (min-width:601px) and (max-width:900px){header.top img{height:40px}header.top nav a{font-size:14px;padding-inline:6px}}
+#d-title{text-wrap:balance}

@@ -29,8 +29,8 @@ def policy(page: pathlib.Path, html: str) -> str:
     return "; ".join([
         "default-src 'self'",
         f"script-src {scripts}",
-        "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
-        "font-src https://fonts.gstatic.com",
+        "style-src 'self' 'unsafe-inline'",
+        "font-src 'self'",
         "img-src 'self' data: blob:",
         f"connect-src {SB}",
         "form-action 'self'",
