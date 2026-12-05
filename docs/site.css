@@ -61,12 +61,12 @@ footer .wrap{display:flex;flex-direction:column;gap:6px}
 @media (prefers-reduced-motion:no-preference){.btn{transition:filter .15s}}
 ul.ticks.no li::before{width:12px;height:3px;border:0;background:var(--muted);transform:none;top:.75em}
 form.waitlist{display:flex;flex-direction:column;gap:12px}
-form.waitlist .row input[type=email]{flex:1 1 220px;min-width:0;font:inherit;font-size:17px;padding:13px 14px;border-radius:8px;border:1px solid var(--line);background:#05080d;color:var(--fg)}
+form.waitlist .row input[type=email]{flex:1 1 220px;min-width:0;font:inherit;font-size:17px;padding:13px 14px;border-radius:8px;border:1px solid var(--control);background:#05080d;color:var(--fg)}
 form.waitlist label.check{display:flex;gap:10px;align-items:center;font-size:15px;color:var(--muted)}
 form.waitlist label.check input{width:18px;height:18px;accent-color:var(--accent)}
 .wl-msg{min-height:1.4em;font-size:15px;color:var(--good)}
 form.audit{display:flex;flex-direction:column;gap:12px}
-form.audit input,form.audit textarea{font:inherit;font-size:17px;padding:13px 14px;border-radius:8px;border:1px solid var(--line);background:#05080d;color:var(--fg);width:100%}
+form.audit input,form.audit textarea{font:inherit;font-size:17px;padding:13px 14px;border-radius:8px;border:1px solid var(--control);background:#05080d;color:var(--fg);width:100%}
 form.audit .btn{align-self:flex-start}
 /* Job Scout "How it works" diagram: YOU steps in orange, JOB SCOUT steps muted. */
 .flow{display:flex;flex-direction:column;gap:14px}
@@ -115,7 +115,53 @@ form.audit .btn{align-self:flex-start}
 @media (min-width:720px){.board{padding:20px}.board .jc{font-size:14px;padding:8px 10px}.board h4{font-size:15px}.board .jc small{font-size:12px}.board .drag{font-size:11px}}
 .yourpart .fine{margin-top:-2px}
 details.howto{margin-top:10px;background:var(--panel-2)}
-details.howto ol{margin:10px 0 0;padding-left:22px;display:flex;flex-direction:column;gap:8px;color:var(--fg)}
+details.howto ol{margin:10px 0 0;padding-left:38px;display:flex;flex-direction:column;gap:8px;color:var(--fg)}
 details.howto ol li{padding:0;min-height:0;counter-increment:none}
 details.howto ol li::before{content:none}
 details.howto p{color:var(--muted);font-size:15px}
+/* ---- Finish-review fixes (Dec 2026) ---- */
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:root{--control:#5b6b88}
+::placeholder{color:#8a94a6}
+/* header: logo never squashes; nav wraps under it on phones with real tap targets */
+header.top .wrap{flex-wrap:wrap;row-gap:0}
+header.top .wrap > a:first-child{flex:none}
+header.top img{height:48px;width:auto;max-width:none}
+header.top nav{flex-wrap:wrap;gap:0 4px}
+header.top nav a{display:inline-flex;align-items:center;min-height:44px;padding-inline:8px;white-space:nowrap}
+@media (max-width:600px){header.top nav{margin-inline:-8px}}
+@media (max-width:360px){header.top nav a{padding-inline:5px;font-size:14px}}
+/* cards: prices and buttons line up across a row */
+.card .price{margin-top:auto}
+.card .btn{padding-inline:16px;white-space:nowrap}
+.btn{text-align:center}
+.btn.ghost{border-color:var(--control)}
+.grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.grid > .card:last-child:nth-child(odd){grid-column:1/-1}
+/* timeline: same border width on every card so dots sit on the line */
+.flow-steps li.you{border:1px solid var(--accent);box-shadow:0 0 0 1px var(--accent)}
+@media (min-width:720px){.flow-steps li.you::before{right:-36px}.flow-steps li.bot::before{left:-36px}}
+.board .jc small{white-space:nowrap;font-size:12px}
+.board .drag{font-size:12px}
+/* FAQ rows: whole row is a 44px tap target */
+details{padding:0}
+details summary{padding:12px 16px;display:list-item}
+details > :not(summary){padding-inline:16px}
+details[open] > :last-child{padding-bottom:14px}
+details.howto{margin-top:10px}
+.copy{min-height:44px;padding:0 16px}
+form.waitlist label.check{min-height:44px}
+form.waitlist .row,form.plan .row{align-items:stretch}
+form input,form textarea,.fields input,.fields select{border-color:var(--control)}
+footer a{display:inline-block;padding-block:12px;margin-block:-12px}
+/* even spacing around headings and plain lists */
+.stack > ul:not([class]),.stack > ol:not([class]){margin:0;padding-left:22px}
+.stack > h2:not(:first-child){margin-top:20px}
+.stack > h3:not(:first-child){margin-top:8px}
+.flow-steps::before{left:9px}
+@media (min-width:720px){.flow-steps::before{left:50%}}
+.btn{border:2px solid transparent}
+.btn.ghost{border:2px solid var(--control)}
+@media (min-width:720px){.grid.tiers{grid-template-columns:repeat(3,1fr)}.grid.tiers > .card:last-child{grid-column:auto}}
+.grid.tiers .btn{font-size:16px}
+.nw{white-space:nowrap}
