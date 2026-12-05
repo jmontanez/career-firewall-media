@@ -10,3 +10,11 @@ Short version of the six planning docs. It changes how Job Scout is delivered. I
 6. **Implementation plan:** Stripe objects → Jason uploads the ZIP to `cf-products/jobscout/` → add the `cf-deliver` entry and redeploy → site copy and button (PR) → remove `docs/downloads/career-firewall-job-scout.zip` and `skills/career-firewall-job-scout/` from the repo → screenshot check at 390 and 1440 px → security check → Jason approves → merge.
 
 **Known limit:** SKILL.md has been public since PR #18 and stays in Git history. Removing it stops new downloads, but anyone who digs through history can still find it.
+
+## Update, Dec 4, 2026: $19 a month
+
+- **Price:** $19 a month (Stripe price `price_1Uj7q1RvU39RPolQsD76nm24`) on a subscription payment link. The one-time $19 link is kept until this merges, then turned off.
+- **Testers:** The tester code now gives 100% off for 3 months (25 uses, expires Jan 3), then $19 a month. A card is collected at checkout, and the checkout and site both say so.
+- **What the monthly fee buys:** every new version of the skill. `cf-deliver` keeps a subscriber's download page working while the subscription is active or trialing, instead of 30 days / 15 opens.
+- **Cancel:** the Stripe customer portal (login page linked from /job-scout/#cancel, the terms and the download page), or by email. Cancelling takes effect at the end of the paid month.
+- **Terms and refunds:** a Job Scout subscription section in the terms, and a 14-day refund on any monthly charge.
