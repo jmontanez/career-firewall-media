@@ -8,23 +8,24 @@
 const SITE = "https://aicareerfirewall.com/";
 const FROM = "The AI Career Firewall <downloads@aicareerfirewall.com>";
 const REPLY_TO = "theaicareerfirewall@gmail.com";
-type Product = { name: string; page: "thanks" | "ai-plan"; steps: string; keep: string; portal?: boolean; subject?: string };
+type Product = { name: string; page: "thanks" | "ai-plan"; steps: string; keep: string; portal?: boolean; subject?: string; intro?: string };
 const ONE_TIME = "This link works for 30 days from your purchase and opens up to 15 times. Each time you get fresh download links, so save your files once you have them.";
 const JOB_SCOUT_STEPS = `Download the ZIP, then follow the setup steps at ${SITE}job-scout/#setup (about 15 minutes on a computer).`;
 const JOB_SCOUT_KEEP = "This link works while your subscription is active and always has the newest version. Manage or cancel anytime on the subscription page.";
-const REPORT_KEEP = "Keep this email. The link opens your report on any device (if it asks for your answers, answer them once).";
+const REPORT_KEEP = "Keep this email. The link opens your report on any device. If it asks for your answers, enter them once and it will remember them.";
 const PRODUCTS: Record<string, Product> = {
   plink_1UVeIFRvU39RPolQHUb9Yefk: { name: "Interview Firewall", page: "thanks", keep: ONE_TIME, steps: "Start with the START HERE guide. It walks you through setup step by step." },
   plink_1UR9xXRvU39RPolQVt1xGFUH: { name: "Layoff Survival Prompt Kit", page: "thanks", keep: ONE_TIME, steps: "Open the PDF and start with the prompts for the day you get the notice." },
   plink_1Uj4XCRvU39RPolQ6rDSHxvH: { name: "Job Scout", page: "thanks", keep: JOB_SCOUT_KEEP, portal: true, steps: JOB_SCOUT_STEPS },
   plink_1Uj7qsRvU39RPolQPjT9YoLK: { name: "Job Scout", page: "thanks", keep: JOB_SCOUT_KEEP, portal: true, steps: JOB_SCOUT_STEPS },
   // Private tester link: 90-day free trial, no card, cancels itself at the end. No subscription page to manage.
-  plink_1UjBb7RvU39RPolQ7LZvEjd0: { name: "Job Scout", page: "thanks", steps: JOB_SCOUT_STEPS,
-    keep: "Your free tester access lasts 3 months and ends on its own. No card is on file, so you'll never be charged. Until then this link always has the newest version." },
+  plink_1UjBb7RvU39RPolQ7LZvEjd0: { name: "Job Scout", page: "thanks", steps: JOB_SCOUT_STEPS, intro: "Welcome to the Job Scout test.",
+    subject: "Welcome to the Job Scout test: your files are ready",
+    keep: "Your free tester access lasts 3 months and ends on its own. No card is on file, so you'll never be charged. Until then this link always has the newest version. To keep using Job Scout after that, subscribe on the Job Scout page." },
   plink_1UZJHLRvU39RPolQJkf26VTX: { name: "Vanguard Report", page: "ai-plan", keep: REPORT_KEEP, steps: "Your report opens on the page. Save it as a PDF from there so you have a copy." },
   plink_1UZJHNRvU39RPolQ3WFujQsD: { name: "Vanguard Advisory", page: "ai-plan", portal: true, subject: "Welcome to Vanguard Advisory: your report is ready",
     steps: "Your plan includes a 60-minute strategy call, a team pulse survey and a quarterly re-score. Reply to this email to book your call.",
-    keep: `${REPORT_KEEP} Cancel anytime by replying to this email or on the subscription page.` },
+    keep: `${REPORT_KEEP} Renews every 3 months until you cancel. Cancel anytime by replying to this email or on the subscription page.` },
 };
 const PORTAL = "https://billing.stripe.com/p/login/3cI00ldx57fS0IM7K108g00";
 const SB = Deno.env.get("SUPABASE_URL")!;
@@ -49,13 +50,14 @@ const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&
 
 function email(p: Product, link: string, first: string) {
   const hi = first ? `Hi ${first},` : "Hi,";
+  const tie = p.intro ? "tester access" : "order";
   const what = p.page === "thanks" ? "files are" : p.name.endsWith("Report") ? "is" : "report is";
   const button = p.page === "thanks" ? "Get your files" : "Open your report";
   const subject = p.subject ?? (p.page === "thanks" ? `Your ${p.name} files are ready` : `Your ${p.name} is ready`);
-  const preheader = p.page === "thanks" ? `Your ${p.name} files are ready. Tap the button to download them.` : `Your ${p.name} is ready. Tap the button to open it.`;
+  const preheader = p.page === "thanks" ? "Your download link is inside. Save your files once you have them." : "Your report link is inside. Keep this email to open it again.";
   const text = [
-    hi, "", `Thanks for your order. Your ${p.name} ${what} ready. ${button}:`, link, "", p.steps, "", p.keep, ...(p.portal ? [`Subscription page: ${PORTAL}`] : []), "",
-    "Please don't forward this email. The link is tied to your order.",
+    hi, "", `${p.intro ?? "Thanks for your order."} Your ${p.name} ${what} ready. ${button}:`, link, "", p.steps, "", p.keep, ...(p.portal ? [`Subscription page: ${PORTAL}`] : []), "",
+    `Please don't forward this email. The link is tied to your ${tie}.`,
     "Questions? Just reply to this email.", "", "The AI Career Firewall", SITE,
   ].join("\n");
   const rich = (t: string) => esc(t).replace(/60-minute/g, "60&#8209;minute")
@@ -68,12 +70,12 @@ function email(p: Product, link: string, first: string) {
 <tr><td style="background:#05080d;border-bottom:4px solid #f7902f;padding:18px 24px;font-weight:bold;font-size:16px;letter-spacing:.02em;color:#ffffff">THE AI CAREER <span style="color:#f7902f">FIREWALL</span></td></tr>
 <tr><td style="padding:28px 24px 8px;font-size:16px;line-height:1.6">
 <p style="margin:0 0 14px">${esc(hi)}</p>
-<p style="margin:0 0 20px">Thanks for your order. Your <b>${esc(p.name)}</b> ${what} ready.</p>
+<p style="margin:0 0 20px">${esc(p.intro ?? "Thanks for your order.")} Your <b>${esc(p.name)}</b> ${what} ready.</p>
 <p style="margin:0 0 24px"><a href="${esc(link)}" style="display:inline-block;background:#f7902f;color:#05080d;font-weight:bold;text-decoration:none;padding:14px 24px;border-radius:8px">${button}</a></p>
-<p style="margin:0 0 14px">${rich(p.steps)}</p>
-<p style="margin:0 0 14px;color:#4a5160;font-size:14px">${rich(p.keep)}${p.portal ? ` <a href="${PORTAL}" style="color:#b8461e">Subscription page</a>` : ""}</p>
+<p style="margin:0 0 14px">${rich(p.steps).replace(/the setup steps at <a href="([^"]+)"[^>]*>[^<]+<\/a>/, 'the <a href="$1" style="color:#b8461e">Job Scout setup steps</a>')}</p>
+<p style="margin:0 0 14px;color:#4a5160;font-size:14px">${p.portal ? rich(p.keep).replace("the subscription page", `<a href="${PORTAL}" style="color:#b8461e">the subscription page</a>`) : rich(p.keep)}</p>
 <p style="margin:0 0 14px;color:#4a5160;font-size:14px">Button not working? Copy this link into your browser:<br><a href="${esc(link)}" style="color:#b8461e;word-break:break-all">${esc(link)}</a></p>
-<p style="margin:0 0 24px;color:#4a5160;font-size:14px">Please don't forward this email. The link is tied to your order. Questions? Just reply.</p>
+<p style="margin:0 0 24px;color:#4a5160;font-size:14px">Please don't forward this email. The link is tied to your ${tie}. Questions? Just reply.</p>
 </td></tr>
 <tr><td style="padding:16px 24px;border-top:1px solid #e3e5ea;font-size:12px;color:#6b7280">The AI Career Firewall, a Montanez Solutions LLC brand · <a href="${SITE}" style="color:#6b7280">aicareerfirewall.com</a> · <a href="${SITE}privacy/" style="color:#6b7280">Privacy</a></td></tr>
 </table></td></tr></table></body></html>`;

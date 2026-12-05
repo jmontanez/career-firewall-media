@@ -199,3 +199,4 @@ ul.files a:hover{border-color:var(--accent);color:var(--accent)}
 @media (min-width:601px){header.top .wrap{max-width:1100px;flex-wrap:nowrap}}
 @media (min-width:601px) and (max-width:900px){header.top img{height:40px}header.top nav a{font-size:14px;padding-inline:6px}}
 #d-title{text-wrap:balance}
+#deliver .fine{max-width:60ch;text-wrap:pretty}
