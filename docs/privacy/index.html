@@ -10,15 +10,18 @@
 <meta name="robots" content="noindex">
 <link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/plex-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../site.css?v=20261205b">
+<link rel="stylesheet" href="../site.css?v=20261205d">
 </head>
 <body>
 <header class="top"><div class="wrap">
   <a href="../"><img src="../assets/logo.svg" alt="The AI Career Firewall" width="174" height="48"></a>
-  <nav>
-    <a href="../privacy/">Privacy</a>
-    <a href="../terms/">Terms</a>
-    <a href="../refunds/">Refunds</a>
+  <nav aria-label="Site">
+    <a href="../">Home</a>
+    <a href="../job-scout/">Job Scout</a>
+    <a href="../interview/"><span>Interview<span class="long"> Firewall</span></span></a>
+    <a href="../free/">Free prompt</a>
+    <a href="../layoff-money/">Layoff help</a>
+    <a href="../ai-plan/">AI plan</a>
   </nav>
 </div></header>
 
@@ -57,12 +60,32 @@
   <p>These companies may keep standard technical logs, such as IP addresses, to run and secure their services.</p>
 
   <h2>How long we keep it</h2>
-  <p>List entries are kept until you ask us to delete them, or until the list closes. Order records are kept as long as tax and accounting rules require. Usage numbers aren't tied to your name or email.</p>
+  <p>List entries are kept until you <a href="#delete">ask us to delete them</a>, or until the list closes. Order records are kept as long as tax and accounting rules require. Usage numbers aren't tied to your name or email.</p>
 
-  <h2>Your choices</h2>
+  <h2 id="delete">Delete my data</h2>
+  <p>You don't need an account. Send one email and we'll do the rest.</p>
+  <div class="row"><a class="btn ghost" href="mailto:theaicareerfirewall@gmail.com?subject=Delete%20my%20data&amp;body=Please%20delete%20the%20data%20you%20hold%20about%20this%20email%20address.">Email us: Delete my data</a></div>
+  <ol>
+    <li>If you have an active Job Scout subscription, cancel it first on the <a href="https://billing.stripe.com/p/login/3cI00ldx57fS0IM7K108g00">subscription page</a>, or ask us to cancel it in your email. Otherwise Stripe keeps billing you.</li>
+    <li>Send it from the email address you used with us, so we know the request is really yours. If you used a different address, tell us which one and we'll confirm with that address first.</li>
+    <li>We delete your data within 30 days and email you when it's done.</li>
+  </ol>
+  <p><b>What we delete:</b></p>
   <ul>
-    <li>Email <a href="mailto:theaicareerfirewall@gmail.com">theaicareerfirewall@gmail.com</a> to see, correct or delete what we hold about you. We'll reply within 30 days.</li>
-    <li>Clear your browser's site data for aicareerfirewall.com to remove the random ID and anything saved in your browser.</li>
+    <li>Your email on any list or waitlist, including the free prompt signup.</li>
+    <li>Your Vanguard Check answers and company details. After this, your report link stops working, so save a copy first.</li>
+    <li>Your email on our download records.</li>
+  </ul>
+  <p><b>What we have to keep:</b></p>
+  <ul>
+    <li>The record of a purchase (order number, product, date and amount), because tax rules require it. Stripe holds these records. We remove your email and answers from our own copies.</li>
+  </ul>
+  <p><b>Other choices:</b></p>
+  <ul>
+    <li>To see or correct what we hold instead, email <a href="mailto:theaicareerfirewall@gmail.com">theaicareerfirewall@gmail.com</a>. We reply within 30 days.</li>
+    <li>To stop emails without deleting anything, reply "unsubscribe" to any email.</li>
+    <li>Usage numbers are tied to a random ID in your browser, not to you. Clear your browser's site data for aicareerfirewall.com to remove that ID and anything saved in your browser.</li>
+    <li>Job Scout data lives in your own Claude and Notion accounts. Delete it there. We never had a copy.</li>
   </ul>
 
   <h2>Security</h2>
@@ -77,8 +100,11 @@
 </main>
 
 <footer><div class="wrap">
-  <span>The AI Career Firewall, a Montanez Solutions LLC brand <span class="nw">· Contact: <a href="mailto:theaicareerfirewall@gmail.com">theaicareerfirewall@gmail.com</a></span></span>
-  <span><a href="../privacy/">Privacy</a> · <a href="../terms/">Terms</a> · <a href="../refunds/">Refunds</a></span>
+  <nav class="foot-nav" aria-label="All pages"><a href="../">Home</a> · <a href="../job-scout/">Job Scout</a> · <a href="../interview/">Interview Firewall</a> · <a href="../free/">Free prompt</a> · <a href="../layoff-money/">Layoff help</a> · <a href="../ai-plan/">AI plan</a></nav>
+  <p>The AI Career Firewall, a Montanez Solutions LLC brand</p>
+  <p>Contact: <a href="mailto:theaicareerfirewall@gmail.com">theaicareerfirewall@gmail.com</a></p>
+  <p><a href="../privacy/">Privacy</a> · <a href="../terms/">Terms</a> · <a href="../refunds/">Refunds</a> · <a href="https://billing.stripe.com/p/login/3cI00ldx57fS0IM7K108g00">Manage subscription</a> · <a href="../privacy/#delete">Delete my data</a></p>
+  <p>Follow: <a href="https://www.linkedin.com/company/146658803/">LinkedIn</a> · <a href="https://www.instagram.com/theaicareerfirewall/">Instagram</a> · <a href="https://www.tiktok.com/@theaicareerfirewall">TikTok</a></p>
 </div></footer>
 </body>
 </html>
