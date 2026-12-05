@@ -6,7 +6,7 @@ A skill saves instructions once so Claude follows them automatically, without yo
 
 Finds jobs posted in the last 36 hours that fit your resume, ranks them, tailors your resume for the ones you pick, and tracks everything in your own Notion. You always press Submit yourself.
 
-$19, one time. Testers get it free with a tester code at checkout. **[Get Job Scout →](https://aicareerfirewall.com/job-scout/)**
+$19 a month, cancel anytime. Testers get 3 months free with a tester code. **[Get Job Scout →](https://aicareerfirewall.com/job-scout/)**
 
 ## Career Firewall Resume Coach
 
