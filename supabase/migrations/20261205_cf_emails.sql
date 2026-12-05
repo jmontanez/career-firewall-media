@@ -9,3 +9,4 @@ create table if not exists public.cf_emails (
 );
 alter table public.cf_emails enable row level security;
 revoke all on public.cf_emails from anon, authenticated;
+grant select, insert, update, delete on public.cf_emails to service_role;
