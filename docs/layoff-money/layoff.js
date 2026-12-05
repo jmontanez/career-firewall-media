@@ -53,7 +53,7 @@ const CL=[
 ];
 let done={};try{done=JSON.parse(localStorage.getItem("cf_layoff_cl")||"{}")}catch(e){}
 function drawCL(){
-  $("cl").innerHTML=CL.map((c,i)=>"<li class='"+(done[i]?"done":"")+"'><label><input type='checkbox' id='cl"+i+"' "+(done[i]?"checked":"")+" aria-label='"+c[1].replace(/'/g,"")+"'><span><span class='when'>"+c[0]+"</span><b>"+c[1]+"</b><span class='desc'>"+c[2]+"</span></span></label></li>").join("");
+  $("cl").innerHTML=CL.map((c,i)=>"<li class='"+(done[i]?"done":"")+"'><label><input type='checkbox' id='cl"+i+"' "+(done[i]?"checked":"")+"><span><span class='when'>"+c[0]+"</span><b>"+c[1]+"</b><span class='desc'>"+c[2]+"</span></span></label></li>").join("");
   CL.forEach((c,i)=>$("cl"+i).addEventListener("change",e=>{done[i]=e.target.checked;try{localStorage.setItem("cf_layoff_cl",JSON.stringify(done))}catch(err){}drawCL()}));
 }
 

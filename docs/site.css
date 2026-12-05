@@ -162,3 +162,4 @@ footer a{display:inline-block;padding-block:12px;margin-block:-12px}
 @media (min-width:720px){.grid.tiers{grid-template-columns:repeat(3,1fr)}.grid.tiers > .card:last-child{grid-column:auto}}
 .grid.tiers .btn{font-size:16px}
 .nw{white-space:nowrap}
+.stack > ul:not([class]) > li + li{margin-top:6px}
