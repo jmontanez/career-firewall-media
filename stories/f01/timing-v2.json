@@ -1,0 +1,108 @@
+{
+  "audio": "f01-vo-v2.mp3",
+  "voice": "vidIQ: My authorized voice (v1 voiceoverId 0eed4e33-8cac-47ec-b718-47bf85f958fe through 24.95 s, CTA voiceoverId e163e578-d3d3-4185-bbcc-16e439eef87c)",
+  "total": 32.3,
+  "cover_t": 3.3,
+  "highlight": [
+    "zero",
+    "rejections",
+    "never",
+    "tailored",
+    "callbacks",
+    "real",
+    "people",
+    "best",
+    "top",
+    "one"
+  ],
+  "segments": [
+    {
+      "beat": "hook",
+      "text": "150 applications.",
+      "start": 0.0,
+      "end": 1.83,
+      "caption": false
+    },
+    {
+      "beat": "hook",
+      "text": "Zero callbacks.",
+      "start": 2.27,
+      "end": 3.59,
+      "caption": false
+    },
+    {
+      "beat": "hook",
+      "text": "Same resume every single time.",
+      "start": 3.92,
+      "end": 6.2
+    },
+    {
+      "beat": "tension",
+      "text": "I checked my email every day.",
+      "start": 6.4,
+      "end": 8.35
+    },
+    {
+      "beat": "tension",
+      "text": "Just rejections.",
+      "start": 8.64,
+      "end": 9.78
+    },
+    {
+      "beat": "tension",
+      "text": "I never changed a thing.",
+      "start": 10.41,
+      "end": 11.89
+    },
+    {
+      "beat": "turn",
+      "text": "I finally paid for help.",
+      "start": 12.47,
+      "end": 13.86
+    },
+    {
+      "beat": "turn",
+      "text": "Tailored resumes got callbacks.",
+      "start": 14.19,
+      "end": 15.97
+    },
+    {
+      "beat": "turn",
+      "text": "But reaching real people at the company worked best.",
+      "start": 16.61,
+      "end": 19.24
+    },
+    {
+      "beat": "payoff",
+      "text": "Tailor the top of your resume to each job.",
+      "start": 19.57,
+      "end": 22.21
+    },
+    {
+      "beat": "payoff",
+      "text": "Then message one person there.",
+      "start": 22.43,
+      "end": 24.73
+    },
+    {
+      "beat": "cta",
+      "text": "So I built Job Scout for anyone in the same boat.",
+      "start": 24.95,
+      "end": 27.65,
+      "caption": false
+    },
+    {
+      "beat": "cta",
+      "text": "Test it free while you can, link in bio.",
+      "start": 28.23,
+      "end": 30.83,
+      "caption": false
+    }
+  ],
+  "end_card": {
+    "start": 24.95,
+    "headline": "Built for anyone in the same boat",
+    "button": "Free for testers · Link in bio",
+    "fine": "Free while testing. Paid later."
+  }
+}

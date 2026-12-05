@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /* Render a Firewall Files episode to a 1080x1920 MP4 plus a cover JPG.
 
-Usage:  node stories/_kit/render.js stories/f01 [--preview 1.0,3.3,...]
+Usage:  node stories/_kit/render.js stories/f01 [--timing timing-v2.json] [--preview 1.0,3.3,...]
 
 The episode folder needs:
   spec.json    approved spec (status "approved" or "rendered", true_story.ok_to_share true)
@@ -50,7 +50,8 @@ function captionChunks(timing, maxWords = 4) {
   if (!["approved", "rendered"].includes(spec.status) || !spec.true_story?.ok_to_share) {
     console.error("Spec is not approved for rendering (needs status approved and true_story.ok_to_share true)."); process.exit(1);
   }
-  const timing = JSON.parse(fs.readFileSync(path.join(ep, "timing.json"), "utf8"));
+  const ti = process.argv.indexOf("--timing");
+  const timing = JSON.parse(fs.readFileSync(path.join(ep, ti > 0 ? process.argv[ti + 1] : "timing.json"), "utf8"));
   timing.captions = captionChunks(timing);
   const pi = process.argv.indexOf("--preview");
   const preview = pi > 0 ? process.argv[pi + 1].split(",").map(Number) : null;

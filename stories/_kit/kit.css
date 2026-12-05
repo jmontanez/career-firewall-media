@@ -47,6 +47,7 @@ body{font-family:var(--body);color:var(--fg)}
 #end .mark .dot{width:20px;height:20px;border-radius:50%;background:var(--accent);box-shadow:0 0 20px var(--accent)}
 #end h2{font-family:var(--display);font-weight:800;font-size:104px;line-height:1.04;letter-spacing:-.01em}
 #end .btn{margin-top:70px;font-family:var(--display);font-weight:800;font-size:64px;color:var(--accent-ink);
-  background:var(--accent);padding:26px 64px;border-radius:999px;box-shadow:0 18px 60px rgba(245,140,45,.35)}
+  background:var(--accent);padding:26px 64px;border-radius:999px;line-height:1.12;white-space:nowrap;box-shadow:0 18px 60px rgba(245,140,45,.35)}
+#end .fineprint{margin-top:34px;font-size:36px;color:var(--muted);font-weight:600}
 #end .follow{margin-top:90px;font-size:44px;color:var(--muted);font-weight:600}
 #end .follow b{color:var(--fg)}

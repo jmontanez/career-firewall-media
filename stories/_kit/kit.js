@@ -26,7 +26,8 @@
       <div id="end">
         <div class="mark"><span class="dot"></span>FIREWALL FILES</div>
         <h2>${K.esc(T.end_card.headline)}</h2>
-        <div class="btn">${K.esc(T.end_card.button)}</div>
+        <div class="btn">${K.esc(T.end_card.button).split(" · ").join("<br>")}</div>
+        ${T.end_card.fine?`<div class="fineprint">${K.esc(T.end_card.fine)}</div>`:""}
         <div class="follow">Follow for the <b>next file.</b></div>
       </div>`;
     window.EPISODE.build(document.getElementById("scene"),S,T);
