@@ -1,4 +1,9 @@
 /* The AI Career Firewall site. One dark brand look: night navy, firewall orange. */
+/* Fonts are served from this site (no Google request). Licensed under the SIL Open Font License; see assets/fonts/README.md. */
+@font-face{font-family:"Archivo";font-style:normal;font-weight:600 800;font-display:swap;src:url(assets/fonts/archivo.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Mono";font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/plex-mono-400.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Mono";font-style:normal;font-weight:600;font-display:swap;src:url(assets/fonts/plex-mono-600.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:400 600;font-display:swap;src:url(assets/fonts/plex-sans.woff2) format("woff2")}
 :root{
   --bg:#090d14; --panel:#111824; --panel-2:#172031; --line:#253047;
   --fg:#f3f5f8; --muted:#a3adbf; --accent:#f58c2d; --accent-ink:#090d14; --good:#5fd39b;
