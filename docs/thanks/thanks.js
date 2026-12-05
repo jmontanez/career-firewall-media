@@ -27,10 +27,10 @@
       (Array.isArray(r.noteLinks)?r.noteLinks:[]).forEach(function(l){var a=link(l);if(a){p.appendChild(document.createTextNode(' '));p.appendChild(a);}});
       box.appendChild(p);
     }
-    if(!r.ok){box.appendChild(el('p','fine','Questions? Email theaicareerfirewall@gmail.com with the email you paid with.'));}
+    if(!r.ok){var q=el('p','fine','Questions? Email ');var m=el('a',null,'theaicareerfirewall@gmail.com');m.href='mailto:theaicareerfirewall@gmail.com';q.appendChild(m);q.appendChild(document.createTextNode(' with the email you paid with.'));box.appendChild(q);}
   }
   if(!/^cs_(live|test)_[A-Za-z0-9]{10,200}$/.test(id)){
-    show({ok:false,title:"We couldn't find your order",message:"This page needs the link Stripe sent you to after paying. Check your email receipt, or email theaicareerfirewall@gmail.com with the email you paid with and we'll send your files."});
+    show({ok:false,title:"We couldn't find your order",message:"This page needs your order link. Find the email from downloads@aicareerfirewall.com (subject \"Your … is ready\") and tap the button, or email theaicareerfirewall@gmail.com with the email you paid with and we'll send your files."});
     return;
   }
   // The order number stays in the address so refreshing or bookmarking works; the no-referrer policy keeps it from leaking to other sites.
