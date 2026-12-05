@@ -8,7 +8,7 @@
 <link rel="canonical" href="https://aicareerfirewall.com/job-scout/">
 <meta name="description" content="A Claude skill that finds jobs posted in the last 36 hours that fit your resume, ranks them, tailors your resume for the ones you pick, and tracks it all in your own Notion.">
 <meta property="og:title" content="Job Scout: find jobs posted in the last 36 hours, and apply first">
-<meta property="og:description" content="Claude skill, $19 a month. Testers get 3 months free. Upload your resume once, say &quot;scout&quot; each morning.">
+<meta property="og:description" content="Claude skill, $19 a month. Testers get 3 months free. Upload your resume once. Fresh jobs land in your Notion every morning.">
 <meta property="og:image" content="https://aicareerfirewall.com/assets/header.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600&display=swap">
@@ -17,17 +17,62 @@
 <body>
 <header class="top"><div class="wrap">
   <a href="../"><img src="../assets/header.png" alt="The AI Career Firewall"></a>
-  <nav><a href="../">Home</a><a href="#setup">Setup</a><a href="#web">Web version</a><a href="#faq">FAQ</a></nav>
+  <nav><a href="../">Home</a><a href="#how">How it works</a><a href="#setup">Setup</a><a href="#web">Web version</a><a href="#faq">FAQ</a></nav>
 </div></header>
 
 <main>
 <section><div class="wrap stack">
   <span class="eyebrow">Claude skill · $19 a month</span>
   <h1>Find jobs posted in the last 36 hours, and apply first.</h1>
-  <p class="lead">Job Scout is a skill for Claude. Give it your resume once. Every morning, say "scout" and it finds new jobs that fit you, ranks them, writes a resume for the ones you pick, and tracks everything in your own Notion.</p>
+  <p class="lead">Job Scout is a skill for Claude. Give it your resume once. Every morning it finds new jobs that fit you and puts them on a board in your own Notion. Drag the ones you like, and it writes a tailored resume and finds the right person to message.</p>
   <div class="row">
     <a class="btn" href="https://buy.stripe.com/7sY9AV64D7fS9fi5BT08g07">Get Job Scout, $19 a month</a>
     <span class="fine">Renews monthly until you cancel. Testers: enter your tester code at checkout for 3 months free, then $19 a month (a card is required). Setup takes about 15 minutes on a computer. Your resume stays in your own Claude and Notion.</span>
+  </div>
+</div></section>
+
+<section id="how"><div class="wrap stack">
+  <span class="eyebrow">How it works</span>
+  <h2>Set it up once. Then it runs every morning on its own.</h2>
+  <p class="lead">Everything lands on a job board in your own Notion. Orange steps are yours. The rest happens without you.</p>
+
+  <div class="flow">
+    <h3 class="flow-phase">Once, about 15 minutes</h3>
+    <ol class="flow-steps">
+      <li class="you"><span class="who">You</span><b>Upload your resume</b><span>Attach your resume or LinkedIn PDF in Claude and say "set me up".</span></li>
+      <li class="bot"><span class="who">Job Scout</span><b>Builds your Notion board</b><span>Reads your resume, picks the job titles to search, and makes a Job Scout board in your Notion: Found, Picked, Tailored, Applied, Interview, Offer.</span></li>
+      <li class="you"><span class="who">You</span><b>Turn on the daily run</b><span>Job Scout walks you through it: a scheduled task in Claude that runs every weekday morning.</span></li>
+    </ol>
+
+    <h3 class="flow-phase">Every morning, automatically</h3>
+    <ol class="flow-steps">
+      <li class="bot"><span class="who">Job Scout</span><b>Finds and ranks fresh jobs</b><span>Checks job boards and company career pages for jobs posted in the last 36 hours, scores them against your resume, and adds the best to <em>Found</em>.</span></li>
+      <li class="you"><span class="who">You</span><b>Drag the ones you like to Picked</b><span>Right in Notion, on your phone or computer. No typing in Claude.</span></li>
+      <li class="bot"><span class="who">Job Scout</span><b>Tailors and finds someone to message</b><span>On the next run, each picked job gets a tailored resume, a cover note, screening answers, the person to message and a note to send. All on the job's Notion page, moved to <em>Tailored</em>.</span></li>
+      <li class="you"><span class="who">You</span><b>Apply, send the note, drag to Applied</b><span>You press Submit and send the note yourself. Nothing goes out without you.</span></li>
+      <li class="bot"><span class="who">Job Scout</span><b>Reminds you to follow up</b><span>Dates each application and puts a short follow-up note on the card when it's time.</span></li>
+    </ol>
+  </div>
+
+  <figure class="board" aria-label="Your Job Scout board in Notion">
+    <figcaption>Your Job Scout board in Notion</figcaption>
+    <div class="cols">
+      <div class="col"><h4>Found</h4><div class="jc">Ops Manager · <span>92</span></div><div class="jc">Program Lead · <span>88</span></div><div class="jc">Ops Director · <span>81</span></div></div>
+      <div class="col you"><h4>Picked</h4><div class="jc moved">Ops Manager · <span>92</span></div><p class="drag">You drag</p></div>
+      <div class="col"><h4>Tailored</h4><div class="jc">Program Lead<small>Resume ✓ · Note to Dana ✓</small></div></div>
+      <div class="col you"><h4>Applied</h4><div class="jc">Ops Lead<small>Follow up Thu</small></div><p class="drag">You drag</p></div>
+    </div>
+  </figure>
+
+  <div class="yourpart">
+    <h3>Your part</h3>
+    <ol>
+      <li>Upload your resume and turn on the daily run <em>(once)</em></li>
+      <li>In Notion, drag the jobs you like to Picked</li>
+      <li>Apply, send the note, and drag the card to Applied</li>
+    </ol>
+    <p class="fine">Want a picked job done right now instead of the next morning? Say "daily run" in Claude.</p>
+    <a class="btn ghost" href="#setup">See the setup steps</a>
   </div>
 </div></section>
 
@@ -37,7 +82,8 @@
     <div class="card"><h3>Finds fresh jobs</h3><p>Reads the career pages of companies you pick, plus Indeed and the open web, for jobs posted in the last 36 hours, and tells you how old each one is. It checks every link and drops postings that have closed.</p></div>
     <div class="card"><h3>Ranks them for you</h3><p>Scores each job out of 100 against your resume and shows the top 10, with why it fits and your biggest gap.</p></div>
     <div class="card"><h3>Tailors your resume</h3><p>Rewrites your real experience to match the jobs you pick, plus a short cover note and screening answers. It never makes anything up.</p></div>
-    <div class="card"><h3>Tracks it in Notion</h3><p>A board in your own Notion moves each job from Found to Tailored, Applied, Interview and Offer, and reminds you to follow up.</p></div>
+    <div class="card"><h3>Finds someone to message</h3><p>Finds the likely hiring manager or someone on the team from public sources, guesses their work email, and writes a short note for you to send.</p></div>
+    <div class="card"><h3>Runs from your Notion</h3><p>A board in your own Notion is where you work. Drag a job to Picked and the next run tailors it. Drag it to Applied and it reminds you to follow up.</p></div>
   </div>
 </div></section>
 
@@ -46,27 +92,29 @@
   <ol class="steps">
     <li><b>Turn on file creation.</b> In Claude, open Settings, then Capabilities, and turn on "Code execution and file creation" (it may be called "Create and edit files").</li>
     <li><b>Add the skill.</b> In Claude, click Customize, then Skills. Click +, then "Upload a skill", and choose the ZIP from your download page. Don't unzip it.</li>
-    <li><b>Connect Notion.</b> Make a free account at notion.com if you don't have one. In Claude, click Customize, then Connectors, search for Notion, click Connect and allow access.</li>
-    <li><b>Say "set me up".</b> Start a new chat, attach your resume or your LinkedIn profile PDF, and type "set me up". Claude checks your setup, asks a few questions, and builds your Job Scout page in Notion.</li>
+    <li><b>Connect Notion.</b> Notion is free and takes about 2 minutes. It's where your job board lives, so you can check it from your phone.
+      <details class="howto"><summary>New to Notion? Here's how</summary>
+        <ol>
+          <li>Go to <a href="https://www.notion.com/" rel="noopener">notion.com</a> and click <b>Get Notion free</b>.</li>
+          <li>Choose <b>Continue with Google</b> (or Apple, or your email). No credit card needed.</li>
+          <li>If it asks how you'll use Notion, pick <b>For personal use</b> (or "Just me"). Skip inviting people and skip the templates. You can close Notion now; Job Scout builds everything for you.</li>
+          <li>Back in Claude, click <b>Customize</b> in the left sidebar, then <b>Connectors</b>. Search for <b>Notion</b>, pick the one made by Notion, and click <b>Connect</b>.</li>
+          <li>Notion opens and asks to let Claude in. Sign in with the same account and click <b>Allow access</b>. Then come back to Claude.</li>
+          <li>Optional: get the free Notion app on your phone and sign in. That's where you'll drag jobs to Picked each morning.</li>
+        </ol>
+        <p>Screens look different? Say "set me up" in Claude anyway. Job Scout checks whether Notion is connected and walks you through what's missing.</p>
+      </details>
+    </li>
+    <li><b>Say "set me up".</b> Start a new chat, attach your resume or your LinkedIn profile PDF, and type "set me up". Claude checks your setup, asks a few questions, builds your Job Scout board in Notion, and walks you through turning on the daily run.</li>
   </ol>
   <p class="fine">Getting your LinkedIn PDF: on a computer, open your LinkedIn profile, click Resources (or More) under your name, then Save to PDF.</p>
 </div></section>
 
 <section><div class="wrap stack">
-  <h2>Every day, say one of these</h2>
-  <div class="code"><div class="bar">What to type in Claude</div>
-<pre>scout                        find jobs from the last 36 hours
-tailor 1, 3                  resumes and answers for jobs 1 and 3
-applied to 1                 move job 1 to Applied, set a follow-up
-got an interview at Acme     move that job to Interview
-where am I?                  your counts and follow-ups
-update my profile            change titles, pay or locations</pre></div>
-</div></section>
-
-<section><div class="wrap stack">
   <h2>What it won't do</h2>
   <ul class="ticks">
-    <li><b>Make things up.</b> No invented numbers, titles or skills. If a bullet needs a number, it asks you.</li>
+    <li><b>Make things up.</b> No invented numbers, titles or skills. If a bullet needs a number it doesn't have, it flags the spot on the job's Notion page for you to fill in.</li>
+    <li><b>Send messages for you.</b> It finds the person and writes the note. You send it. It never logs in to LinkedIn to look people up.</li>
     <li><b>Hit Submit for you.</b> It can fill in an application on a company's own career site, then it stops and shows you everything first.</li>
     <li><b>Run bots on LinkedIn or Indeed.</b> LinkedIn bans bots, and auto-apply tools get accounts restricted. You get the link and the materials instead.</li>
     <li><b>Share your data.</b> Your resume and job board stay in your own Claude and Notion. Nothing comes to this site.</li>
@@ -97,6 +145,7 @@ update my profile            change titles, pay or locations</pre></div>
     <details id="cancel"><summary>How do I cancel?</summary><p>Open the <a href="https://billing.stripe.com/p/login/3cI00ldx57fS0IM7K108g00">subscription page</a>, enter the email you paid with, and click Cancel. Or email theaicareerfirewall@gmail.com. You keep access until the end of the month you've paid for, and you won't be charged again.</p></details>
     <details><summary>How do I become a tester?</summary><p>Email theaicareerfirewall@gmail.com and ask for a tester code. Spots are limited.</p></details>
     <details><summary>What can I look at before I upload it?</summary><p>The ZIP holds one plain-text file, SKILL.md. Open the ZIP and read it before you upload it to Claude.</p></details>
+    <details><summary>Do I have to open Claude every day?</summary><p>No. During setup, Job Scout turns on a daily run: a scheduled task in Claude that runs every weekday morning on its own. You work from your Notion board. If your Claude plan doesn't have scheduled tasks, open Claude in the morning and say "daily run". It does the same thing.</p></details>
     <details><summary>Something isn't working.</summary><p>Start a new chat and say "use Job Scout: set me up". Claude checks each setting and tells you what to fix. Still stuck? Email theaicareerfirewall@gmail.com with a screenshot.</p></details>
   </div>
 </div></section>

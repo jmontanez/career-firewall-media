@@ -68,3 +68,54 @@ form.waitlist label.check input{width:18px;height:18px;accent-color:var(--accent
 form.audit{display:flex;flex-direction:column;gap:12px}
 form.audit input,form.audit textarea{font:inherit;font-size:17px;padding:13px 14px;border-radius:8px;border:1px solid var(--line);background:#05080d;color:var(--fg);width:100%}
 form.audit .btn{align-self:flex-start}
+/* Job Scout "How it works" diagram: YOU steps in orange, JOB SCOUT steps muted. */
+.flow{display:flex;flex-direction:column;gap:14px}
+.flow-phase{font-family:var(--mono);font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:12px}
+.flow-phase::after{content:"";flex:1;height:1px;background:var(--line)}
+.flow-steps{list-style:none;margin:0 0 10px;padding:0 0 0 26px;position:relative;display:flex;flex-direction:column;gap:12px}
+.flow-steps::before{content:"";position:absolute;left:8px;top:10px;bottom:10px;width:2px;background:var(--line)}
+.flow-steps li{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px;display:flex;flex-direction:column;gap:4px}
+.flow-steps li::before{content:"";position:absolute;left:-26px;top:20px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:2px solid var(--muted)}
+.flow-steps li b{font-family:var(--display);font-size:18px;font-weight:800;line-height:1.2}
+.flow-steps li > span:last-child{color:var(--muted);font-size:15px;line-height:1.5}
+.flow-steps .who{align-self:flex-start;font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:2px 8px;border-radius:4px;border:1px solid var(--line);color:var(--muted)}
+.flow-steps li.you{border:2px solid var(--accent);background:var(--panel-2)}
+.flow-steps li.you::before{background:var(--accent);border-color:var(--accent)}
+.flow-steps li.you .who{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+@media (min-width:720px){
+  .flow-steps{padding:0}
+  .flow-steps::before{left:50%;margin-left:-1px}
+  .flow-steps li{width:calc(50% - 26px)}
+  .flow-steps li.you{align-self:flex-start}
+  .flow-steps li.bot{align-self:flex-end}
+  .flow-steps li::before{top:20px}
+  .flow-steps li.you::before{left:auto;right:-35px}
+  .flow-steps li.bot::before{left:-35px}
+}
+.yourpart{background:var(--panel-2);border:2px solid var(--accent);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:12px}
+.yourpart ol{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:6px;font-family:var(--display);font-weight:700;font-size:18px}
+.yourpart ol li::marker{color:var(--accent)}
+.yourpart em{font-style:normal;color:var(--muted);font-weight:600;font-size:15px}
+.yourpart .btn{align-self:flex-start;font-size:16px;padding:12px 20px;min-height:44px}
+.flow-steps li em{font-style:normal;color:var(--fg);font-weight:600}
+/* mini Notion board */
+.board{margin:0;background:#05080d;border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:12px}
+.board figcaption{font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.board .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+@media (min-width:560px){.board .cols{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.board .col{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.board .col.you{border-color:var(--accent)}
+.board h4{margin:0;font-family:var(--display);font-size:13px;font-weight:800;color:var(--muted)}
+.board .col.you h4{color:var(--accent)}
+.board .jc{background:var(--panel-2);border:1px solid var(--line);border-radius:6px;padding:6px 7px;font-size:12px;line-height:1.3;font-weight:600;overflow-wrap:break-word}
+.board .jc span{color:var(--accent)}
+.board .jc small{display:block;color:var(--good);font-weight:600;font-size:11px;margin-top:2px}
+.board .jc.moved{border:1px dashed var(--accent)}
+.board .drag{margin:0;font-family:var(--mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+@media (min-width:720px){.board{padding:20px}.board .jc{font-size:14px;padding:8px 10px}.board h4{font-size:15px}.board .jc small{font-size:12px}.board .drag{font-size:11px}}
+.yourpart .fine{margin-top:-2px}
+details.howto{margin-top:10px;background:var(--panel-2)}
+details.howto ol{margin:10px 0 0;padding-left:22px;display:flex;flex-direction:column;gap:8px;color:var(--fg)}
+details.howto ol li{padding:0;min-height:0;counter-increment:none}
+details.howto ol li::before{content:none}
+details.howto p{color:var(--muted);font-size:15px}
