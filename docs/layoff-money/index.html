@@ -12,7 +12,7 @@
 <meta property="og:image" content="https://aicareerfirewall.com/assets/header.png">
 <link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/plex-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../site.css?v=20261205b">
+<link rel="stylesheet" href="../site.css?v=20261205c">
 <style>
 .calc{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:14px}
 .fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
@@ -52,9 +52,12 @@ form.plan .row input[type=email]{flex:1 1 220px;min-width:0;font:inherit;font-si
 <body>
 <header class="top"><div class="wrap">
   <a href="../"><img src="../assets/logo.svg" alt="The AI Career Firewall" width="174" height="48"></a>
-  <nav>
-    <a href="../free/">Free kit</a>
+  <nav aria-label="Site">
+    <a href="../">Home</a>
+    <a href="../job-scout/">Job Scout</a>
     <a href="../interview/">Interview Firewall</a>
+    <a href="../free/">Free kit</a>
+    <a href="../layoff-money/" aria-current="page">Laid off?</a>
   </nav>
 </div></header>
 
@@ -139,12 +142,13 @@ form.plan .row input[type=email]{flex:1 1 220px;min-width:0;font:inherit;font-si
 </main>
 
 <footer><div class="wrap">
+  <nav class="foot-nav" aria-label="All pages"><a href="../">Home</a> · <a href="../job-scout/">Job Scout</a> · <a href="../interview/">Interview Firewall</a> · <a href="../free/">Free kit</a> · <a href="../layoff-money/">Laid off?</a> · <a href="../ai-plan/">AI plan</a></nav>
   <span>The AI Career Firewall, a Montanez Solutions LLC brand <span class="nw">· Contact: <a href="mailto:theaicareerfirewall@gmail.com">theaicareerfirewall@gmail.com</a></span></span>
-  <span>Educational tools only, not tax, legal or financial advice. Rules vary by state and by plan; confirm with your plan administrator, your state unemployment office or a professional.</span>
   <span><a href="../privacy/">Privacy</a> · <a href="../terms/">Terms</a> · <a href="../refunds/">Refunds</a></span>
+  <span>Follow: <a href="https://www.linkedin.com/company/146658803/">LinkedIn</a> · <a href="https://www.instagram.com/theaicareerfirewall/">Instagram</a> · <a href="https://www.tiktok.com/@theaicareerfirewall">TikTok</a></span>
 </div></footer>
 
-<script src="layoff.js?v=20261205b"></script>
-<script src="../stats.js?v=20261205b"></script>
+<script src="layoff.js?v=20261205c"></script>
+<script src="../stats.js?v=20261205c"></script>
 </body>
 </html>

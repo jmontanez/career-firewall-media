@@ -47,7 +47,11 @@ input,select{width:100%;padding:12px 14px;border-radius:10px;border:1.5px solid 
 .nav{display:flex;justify-content:space-between;margin-top:16px}
 .hidden{display:none!important}
 .brand{display:flex;justify-content:space-between;align-items:center;font-size:13px;margin-bottom:26px}
-.brand a{color:var(--muted);text-decoration:none}
+.brand{flex-wrap:wrap;gap:4px 12px}
+.brand nav{display:flex;flex-wrap:wrap;gap:0 4px;margin-inline:-8px}
+.brand a{color:var(--muted);text-decoration:none;display:inline-flex;align-items:center;min-height:44px;padding-inline:8px}
+.brand a:hover{color:var(--accent)}
+.foot-nav{margin-bottom:8px}
 .brand b{font-family:Fraunces,serif;font-size:16px}
 .capture{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
 .capture input{flex:1;min-width:200px;background:var(--card)}
@@ -99,7 +103,13 @@ footer{margin-top:40px;font-size:12px;color:var(--muted)}
 </head>
 <body>
 <div class="wrap">
-<div class="brand"><b>Vanguard Check</b><a href="../">by The AI Career Firewall</a></div>
+<div class="brand"><b>Vanguard Check</b><nav aria-label="Site">
+  <a href="../">Home</a>
+  <a href="../job-scout/">Job Scout</a>
+  <a href="../interview/">Interview Firewall</a>
+  <a href="../free/">Free kit</a>
+  <a href="../layoff-money/">Laid off?</a>
+</nav></div>
 
 <section id="intro">
   <div class="eyebrow">Vanguard Check · free 4-minute scorecard</div>
@@ -188,7 +198,8 @@ footer{margin-top:40px;font-size:12px;color:var(--muted)}
   <article class="doc" id="doc"></article>
 </section>
 
-<footer>Vanguard Check by <a href="../">The AI Career Firewall</a> · Contact: theaicareerfirewall@gmail.com<br>Benchmarks from PwC's 2026 Global CEO Survey. Scoring is directional, not a formal audit. Tool names are examples; check current plans and pricing.<br><a href="../privacy/">Privacy</a> · <a href="../terms/">Terms</a> · <a href="../refunds/">Refunds</a></footer>
+<footer>
+<nav class="foot-nav" aria-label="All pages"><a href="../">Home</a> · <a href="../job-scout/">Job Scout</a> · <a href="../interview/">Interview Firewall</a> · <a href="../free/">Free kit</a> · <a href="../layoff-money/">Laid off?</a> · <a href="../ai-plan/">AI plan</a></nav>Vanguard Check by <a href="../">The AI Career Firewall</a> · Contact: theaicareerfirewall@gmail.com<br>Benchmarks from PwC's 2026 Global CEO Survey. Scoring is directional, not a formal audit. Tool names are examples; check current plans and pricing.<br><a href="../privacy/">Privacy</a> · <a href="../terms/">Terms</a> · <a href="../refunds/">Refunds</a></footer>
 </div>
 
 <script>
@@ -386,6 +397,6 @@ function restart(){ans=Array(Q.length).fill(null);show("about")}
  if(sid&&/^cs_(live|test)_[A-Za-z0-9]+$/.test(sid))unlock(sid);
 })();
 </script>
-<script src="../stats.js?v=20261205b"></script>
+<script src="../stats.js?v=20261205c"></script>
 </body>
 </html>
