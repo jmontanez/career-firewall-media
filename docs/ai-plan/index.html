@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src https://hixdlykszbcerlccvhkq.supabase.co; form-action 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; connect-src https://hixdlykszbcerlccvhkq.supabase.co; form-action 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vanguard Check: free AI readiness scorecard for your business</title>
@@ -10,9 +10,10 @@
 <meta name="description" content="Answer 12 questions and see if your business is in the 12% that actually profits from AI. Free score, plus a plan built for your gaps.">
 <meta property="og:title" content="Vanguard Check: is your business in the 12% that profits from AI?">
 <meta property="og:description" content="A free 4-minute AI readiness scorecard for small and mid-sized businesses.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
+@font-face{font-family:"Fraunces";font-style:normal;font-weight:600 800;font-display:swap;src:url(../assets/fonts/fraunces.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:400 600;font-display:swap;src:url(../assets/fonts/inter.woff2) format("woff2")}
+
 :root{--ink:#14171f;--muted:#5d6472;--line:#e3e1da;--bg:#f7f5ef;--card:#fff;--accent:#d4572a;--accent2:#1f6f5c}
 *{box-sizing:border-box}
 body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
@@ -384,6 +385,6 @@ function restart(){ans=Array(Q.length).fill(null);show("about")}
  if(sid&&/^cs_(live|test)_[A-Za-z0-9]+$/.test(sid))unlock(sid);
 })();
 </script>
-<script src="../stats.js?v=20261205"></script>
+<script src="../stats.js?v=20261205b"></script>
 </body>
 </html>
