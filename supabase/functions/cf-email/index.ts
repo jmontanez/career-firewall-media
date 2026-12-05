@@ -132,7 +132,7 @@ Deno.serve(async (req) => {
   if (!p || !/^[^\s@<>",;]+@[^\s@<>",;]+\.[^\s@<>",;]+$/.test(to) || to.length > 254) return ok("not ours");
 
   let c: boolean | "busy";
-  try { c = await claim(id, p.name); } catch (e) { console.error("cf-email claim", id, String(e)); return new Response("db", { status: 500 }); }
+  try { c = await claim(id, p.name); } catch (e) { console.error("cf-email claim", id.slice(0, 16), String(e)); return new Response("db", { status: 500 }); }
   if (c === false) return ok("already handled");
   if (c === "busy") return new Response("in progress", { status: 409 }); // Stripe retries; by then it's sent or stale
 
@@ -147,15 +147,16 @@ Deno.serve(async (req) => {
       body: JSON.stringify({ from: FROM, to: [to], reply_to: REPLY_TO, subject: m.subject, html: m.html, text: m.text }),
     });
   } catch (e) {
-    console.error("cf-email resend unreachable", id, String(e));
+    console.error("cf-email resend unreachable", id.slice(0, 16), String(e));
     await release(id); // let Stripe's retry send it
     return new Response("send failed", { status: 502 });
   }
   if (sent.ok) { await mark(id, "sent"); return ok("sent"); }
-  const detail = (await sent.text().catch(() => "")).slice(0, 300);
-  console.error("cf-email resend error", id, sent.status, detail);
-  if (sent.status === 429 || sent.status >= 500) { await release(id); return new Response("send failed", { status: 502 }); }
-  // A 4xx won't succeed on retry (bad address, domain not verified): record it and stop Stripe retrying.
+  // Log only Resend's error name: its message can echo the buyer's address, and the full order id opens the download page.
+  const name = await sent.json().then((j) => String(j?.name ?? "").slice(0, 60)).catch(() => "");
+  console.error("cf-email resend error", id.slice(0, 16), sent.status, name);
+  if (sent.status === 401 || sent.status === 403 || sent.status === 429 || sent.status >= 500) { await release(id); return new Response("send failed", { status: 502 }); }
+  // Other 4xx won't succeed on retry (bad address, bad request). 401/403 (key or domain problem) are retried above so a fix lets Stripe resend: record it and stop Stripe retrying.
   await mark(id, `failed ${sent.status}`);
   return ok("failed, recorded");
 });
