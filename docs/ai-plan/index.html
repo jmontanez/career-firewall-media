@@ -375,6 +375,7 @@ async function unlock(id){
    if(p.ans&&p.about&&p.about.co===j.company){ans=p.ans;res=compute()}
    store.set("vc_session",id);openReport();return}
   if(r&&r.status===402){await new Promise(x=>setTimeout(x,3000));continue}
+  if(r&&r.status===410){status("This report was deleted","<p>You asked us to delete your data, so this report is no longer stored. To get a new one, take the scorecard again. Questions? Email <b>theaicareerfirewall@gmail.com</b>.</p>");return}
   if(r&&r.status===409){status("One more step","<p>Your payment went through, but we couldn't find your answers. Retake the 12 questions once and your full report will open right away.</p><button class='btn' onclick='show(\"about\")'>Answer the questions</button>");store.set("vc_session",id);return}
   break;
  }
