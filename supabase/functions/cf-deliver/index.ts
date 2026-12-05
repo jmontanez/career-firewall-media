@@ -8,7 +8,7 @@
 const SITE = "https://aicareerfirewall.com/";
 const THANKS = `${SITE}thanks/`;
 const CORS = { "Access-Control-Allow-Origin": "https://aicareerfirewall.com", "Vary": "Origin" };
-const PRODUCTS: Record<string, { name: string; files: string[]; next: { label: string; url: string } }> = {
+const PRODUCTS: Record<string, { name: string; files: string[]; next: { label: string; url: string }; tester?: boolean }> = {
   plink_1UVeIFRvU39RPolQHUb9Yefk: { name: "Interview Firewall", files: [
     "interview/Interview Firewall - START HERE guide.pdf",
     "interview/Interview Firewall - START HERE guide.docx",
@@ -20,8 +20,10 @@ const PRODUCTS: Record<string, { name: string; files: string[]; next: { label: s
     "kit/Layoff Survival Prompt Kit.pdf",
     "kit/Layoff Survival Prompt Kit.docx",
   ], next: { label: "free layoff money tools", url: `${SITE}layoff-money/` } },
-  plink_1Uj4XCRvU39RPolQ6rDSHxvH: { name: "Job Scout", files: ["jobscout/career-firewall-job-scout.zip"], next: { label: "Job Scout setup steps", url: `${SITE}job-scout/#setup` } },
-  plink_1Uj7qsRvU39RPolQPjT9YoLK: { name: "Job Scout", files: ["jobscout/career-firewall-job-scout.zip"], next: { label: "Job Scout setup steps", url: `${SITE}job-scout/#setup` } },
+  plink_1Uj4XCRvU39RPolQ6rDSHxvH: { name: "Job Scout", files: ["jobscout/career-firewall-job-scout.zip"], next: { label: "Setup steps", url: `${SITE}job-scout/#setup` } },
+  plink_1Uj7qsRvU39RPolQPjT9YoLK: { name: "Job Scout", files: ["jobscout/career-firewall-job-scout.zip"], next: { label: "Setup steps", url: `${SITE}job-scout/#setup` } },
+  // Private tester link: 90-day free trial, no card, cancels itself when the trial ends. Capped at 25 checkouts in Stripe.
+  plink_1UjBb7RvU39RPolQ7LZvEjd0: { name: "Job Scout", tester: true, files: ["jobscout/career-firewall-job-scout.zip"], next: { label: "Setup steps", url: `${SITE}job-scout/#setup` } },
 };
 const MAX_DAYS = 30, MAX_OPENS = 15, LINK_SECONDS = 3600;
 const PORTAL = "https://billing.stripe.com/p/login/3cI00ldx57fS0IM7K108g00";
@@ -68,6 +70,7 @@ Deno.serve(async (req) => {
     if (sr.ok) {
       const sub = await sr.json();
       if (sub.status !== "active" && sub.status !== "trialing") {
+        if (prod.tester) return json(403, { title: "Your free tester access has ended", message: "Thanks for testing Job Scout. To keep using it, subscribe for $19 a month on the Job Scout page.", links: [{ label: "Job Scout page", url: `${SITE}job-scout/` }] });
         return json(403, { title: "Your subscription has ended", message: `This download page works while your ${prod.name} subscription is active. To start again, subscribe on the Job Scout page. To check your billing, open the subscription page.`, links: [{ label: "Job Scout page", url: `${SITE}job-scout/` }, { label: "Subscription page", url: PORTAL }] });
       }
       subscribed = true;
@@ -99,9 +102,12 @@ Deno.serve(async (req) => {
     files.push({ label: file, url: `${SB}/storage/v1${signedURL}&download=${encodeURIComponent(file)}` });
   }
   if (!files.length) return json(500, { title: "Thanks for your order", message: `Your payment went through, but we couldn't load your files. ${SUPPORT} and we'll send them right away.` });
-  const note = subscribed
+  const tester = subscribed && prod.tester === true;
+  const note = tester
+    ? "Bookmark this page. Your free tester access lasts 3 months and ends on its own. No card is on file, so you'll never be charged. To keep using it after that, subscribe on the Job Scout page. Until then this page always has the newest version. Please don't share this page: it's tied to your tester access."
+    : subscribed
     ? "Bookmark this page. While your subscription is active it always has the newest version. Manage or cancel anytime on the subscription page. Please don't share this page: it's tied to your subscription."
     : `Need them again later? Reopen this page within ${MAX_DAYS} days for fresh links. Please don't share this page: it's tied to your order.`;
   return json(200, { title: `Your ${prod.name} is ready`, message: "Download your files below. The links work for 1 hour. Save them somewhere you'll find them again.",
-    files, next: prod.next, note, noteLinks: subscribed ? [{ label: "Subscription page", url: PORTAL }] : [] });
+    files, next: prod.next, note, noteLinks: subscribed && !tester ? [{ label: "Subscription page", url: PORTAL }] : [] });
 });
