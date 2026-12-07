@@ -17,7 +17,7 @@ Makes every resume bullet lead with a measurable result, asks for real numbers i
 How to add it (free plan works):
 
 1. In Claude, go to **Settings > Capabilities** and turn on **Code execution and file creation**.
-2. Go to **Customize > Skills**, click **+**, then **Upload a skill**, and choose the ZIP you downloaded. Don't unzip it.
+2. Go to **Customize > Skills**, click **+**, then **Upload a skill**, and choose the ZIP you downloaded. Don't unzip it. No Customize? Go to **Settings > Plugins**, click **Browse plugins**, then **Upload plugin**.
 3. Make sure the skill's toggle is on. Then paste a resume bullet and say "improve this." Claude uses the skill on its own.
 
 What's inside: one plain-text file, [SKILL.md](career-firewall-resume-coach/SKILL.md). Read it before you upload, and edit it to fit your field if you like.
